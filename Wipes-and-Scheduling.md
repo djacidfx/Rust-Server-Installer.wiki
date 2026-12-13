@@ -26,7 +26,7 @@ On Ubuntu every wipe also leaves a full identity copy in a `.wipe-*` folder unde
 
 ## In-game wipe timer versus actual wipe execution
 
-Facepunch's [wipe timer](https://wiki.facepunch.com/rust/server-wipe-timer) tracks the announced wipe date and drives some in-game event timing. **It does not itself safely stop the server, create backups, delete the intended world files, or restart the server.** See [tags and wipe timer](Server-Tags-and-Wipe-Timer) for `PrintWipe` verification. Actual automated deletion remains a separate, opt-in manager feature under development.
+Facepunch's [wipe timer](https://wiki.facepunch.com/rust/server-wipe-timer) tracks the announced wipe date and drives some in-game event timing. **It does not itself safely stop the server, create backups, delete the intended world files, or restart the server.** See [tags and wipe timer](Server-Tags-and-Wipe-Timer) for `PrintWipe` verification. Automated deletion is a separate, opt-in installer schedule, described below.
 
 ## Scheduled wipes
 
