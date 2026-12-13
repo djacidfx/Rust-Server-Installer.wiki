@@ -2,7 +2,7 @@
 
 [← Security](Security-and-Administrators) · [Wipes →](Wipes-and-Scheduling)
 
-> **Development preview.** Both installers make SHA-256 verified copies of a stopped server's identity folder. A restore has been checked once on a real Windows server and has not been rechecked on Ubuntu, so test a restore yourself.
+> **Development preview.** Both installers make SHA-256 verified copies of a stopped server's identity folder. A restore has been checked once each on a real Windows and Ubuntu server, so test a restore yourself.
 
 ## Using the installer
 
