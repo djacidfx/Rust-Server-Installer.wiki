@@ -45,7 +45,7 @@ The Ubuntu installer does not add frameworks. To run one on Linux, install the s
 2. Record the Rust build, server identity, map source, and plugins (if any).
 3. Gracefully stop and verify a world save.
 4. Make a **verified** backup of the full identity directory and server configuration.
-5. Install the chosen framework following its official current instructions, without deleting the identity directory.
+5. On a server the Windows installer manages, use `framework` as in section 3. Do not copy framework files in by hand: the manager then refuses `framework` and `update`. On a server you manage yourself, follow the framework's official instructions without deleting the identity directory.
 6. Start and verify the existing world loads and framework initialization succeeds.
 7. Add plugins individually; check dependencies and configuration.
 8. Test owner permissions and client login; if anything fails, restore your backup.

@@ -16,7 +16,7 @@
 | Query port | Server discovery | Confirm current Rust behavior and firewall rules |
 | RCON | Remote administration | Use a strong secret and restricted access |
 
-The original Windows installer prompts for many of these values and writes `server/<identity>/cfg/server.cfg`. Verify actual generated content before treating it as authoritative.
+> **Installer users: do not edit `server.cfg`.** It holds only the line setup generated. With an added setting, Windows refuses every management action, and Ubuntu refuses to start, update or back up until you remove it. Change settings with `edit` (Windows) or `sudo rustctl edit` (Ubuntu). The preview installers keep the identity and terrain fixed after setup and do not offer RCON.
 
 ## Safe change procedure
 
@@ -38,4 +38,4 @@ Assign each instance a distinct identity, installation directory or carefully is
 
 ## Configuration safety
 
-Avoid placing passwords in public scripts, screenshots, issue reports, or source control. Treat RCON as privileged access. The current script's generated launchers should be reviewed before production use.
+Avoid placing passwords in public scripts, screenshots, issue reports, or source control. Treat RCON as privileged access.

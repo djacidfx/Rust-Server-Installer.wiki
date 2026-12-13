@@ -2,6 +2,8 @@
 
 [Home](Home) · [Wipes](Wipes-and-Scheduling) · [Branding](Server-Branding-and-Discovery)
 
+> **Installer users:** the steps below need a server console or RCON. The Ubuntu preview offers neither, and `server.cfg` must not be edited.
+
 ## Server browser tags
 
 Facepunch documents `server.tags` as a comma-separated list. Examples include `weekly`, `biweekly`, `monthly`, `pve`, `roleplay`, and `vanilla`. **Do not combine mutually exclusive tags** such as weekly and monthly; tags should describe the server you actually operate.

@@ -4,6 +4,8 @@
 
 ## Granting administrator rights
 
+> **Installer users:** the Ubuntu preview offers no server console and neither installer offers RCON. To manage roles use `admin`, `admins` and `remove` in the Windows menu, or `sudo rustctl admin`, `admins` and `remove` on Ubuntu, with the server stopped.
+
 From the server console, use your own **17-digit SteamID64**:
 
 ```text

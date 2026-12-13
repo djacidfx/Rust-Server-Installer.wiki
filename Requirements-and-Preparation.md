@@ -12,7 +12,7 @@
 - Decide whether your server will be local-only, LAN, or public internet-facing.
 - Choose a server identity, hostname, world size/seed, player limit, and ports.
 - Have your own SteamID64 available if you want owner permissions.
-- The preview does not offer RCON and needs no password from you. If you set up RCON yourself, use a long unique password.
+- The preview does not offer RCON and needs no password from you. Do not edit `server.cfg` to turn it on.
 
 ## Preflight checklist
 

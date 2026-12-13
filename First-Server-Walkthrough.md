@@ -29,7 +29,7 @@ SteamCMD installs Rust Dedicated Server using app **258550**, anonymously. You n
 
 ## 3. First start and success check
 
-1. Inspect generated configuration and launch scripts. Never leave a sample RCON password.
+1. Check the settings in the setup summary. Do not edit `server.cfg`; change settings with `edit`.
 2. Start the server and allow several minutes for initial world generation.
 3. Look for a successful startup message, confirm a world save exists, and inspect logs for fatal errors.
 4. On the **same computer** launch Rust, press **F1**, and enter `client.connect localhost:28015` (replace port if changed).

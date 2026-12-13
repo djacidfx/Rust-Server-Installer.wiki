@@ -6,7 +6,7 @@
 
 ## Requirements
 
-Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backups, internet access, 64-bit PowerShell (PowerShell 7 is preferred, Windows PowerShell 5.1 works) and an ordinary user account. Do not run the wizard as administrator.
+Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backups, internet access, 64-bit PowerShell (PowerShell 7 is preferred; Windows PowerShell 5.1 is accepted but not yet verified with a real server) and an ordinary user account. Do not run the wizard as administrator.
 
 ## Guided first-time installation
 
@@ -32,18 +32,26 @@ Use the `.bat` files in the installed server folder.
 | `WipeServer.bat` | **Destructive** map or blueprint wipe, after a verified backup |
 | `ConfigureServer.bat` | Name, description, player limit, address and backup retention |
 
-To stop, type `server.save` in the server console, wait for `Saving complete`, then type `quit` within 30 seconds. The manager reports success only when it can see a fresh save.
+To stop, **run `StopServer.bat` first**. Then in the server console type `server.save`, wait for `Saving complete`, and type `quit` within 30 seconds. The manager reports success only when it can see a fresh save.
+
+If the console was closed or quit without running stop, or after a crash or a Windows restart, check the world and then choose `confirm` in the menu. Until you do, wipes, updates and rollback are blocked.
 
 Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list` and `upgrade`. The [Windows guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/windows/README.md) explains each one.
 
 ## Running setup again
 
-Setup recognizes a server it manages and opens management. Choose a new folder name for another server. It never imports or changes an older batch installation; see [Server migration](Server-Migration).
+Setup recognizes a server it manages and opens management. Choose a new folder name for another server. It never imports or changes an older batch installation, and old saves cannot be imported; see [Moving from a batch installation](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/MIGRATION.md).
 
 ## First-run acceptance
 
 Confirm that the server stays running, a world save is created and a Rust client can connect. A successful local start does **not** prove that internet players can reach you.
 
+## Next steps
+
+[Modded server setup](Modded-Server-Setup) · [Plugins](Installing-and-Configuring-Plugins) · [Troubleshooting](Troubleshooting)
+
+Do not solve a file-permission problem by granting Everyone full control of a drive or folder.
+
 ## The older batch installer
 
-The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone `Setup.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by the preview. If you already use it, back up its identity folder before any change.
+The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone script, `Rust.Server.Install.Script.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by the preview. If you already use it, back up its identity folder before any change.

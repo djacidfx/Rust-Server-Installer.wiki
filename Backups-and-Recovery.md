@@ -9,7 +9,7 @@
 | Task | Windows (menu or `.bat`) | Ubuntu |
 | --- | --- | --- |
 | Back up (stop first) | `backup` | `sudo rustctl backup` |
-| List and check | `snapshots`, `verify` | `sudo rustctl snapshots`, `sudo rustctl verify ID` |
+| List and check (stop first on Ubuntu) | `snapshots`, `verify` | `sudo rustctl snapshots`, `sudo rustctl verify ID` |
 | Restore | `restore` | `sudo rustctl restore ID` |
 | Copy to another disk | `export`, `import` | `sudo rustctl export ID FOLDER`, `sudo rustctl import FOLDER` |
 | Keep a limited number | `edit` | `sudo rustctl retention` |

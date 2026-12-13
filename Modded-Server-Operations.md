@@ -17,7 +17,7 @@
 3. Create and verify a backup of world, configuration, plugins, and plugin data.
 4. Read Rust update notes and framework compatibility notices.
 5. Update the base Rust server.
-6. Update the mod framework using its **official** current installation process.
+6. Update the mod framework. On a server the Windows installer manages, `update` reinstalls it and carries its plugin folder; do not copy files in by hand. Elsewhere use the framework's **official** current process.
 7. Update plugins in controlled batches, starting with critical dependencies.
 8. Inspect logs, validate permissions, and test client login.
 9. Roll back only using a verified compatible backup and version plan.
