@@ -2,9 +2,9 @@
 
 [← Wipes](Wipes-and-Scheduling) · [Troubleshooting →](Troubleshooting)
 
-## Current update workflow
+## With the installer
 
-The original Windows installer generates `UpdateServer.bat` to invoke SteamCMD for Rust Dedicated Server app **258550** and may include mod-framework steps depending on selection. Review the generated script and test with a disposable server first.
+Stop the server, then `check` to compare builds and `update` to stage a fresh validated copy (`sudo rustctl check` and `sudo rustctl update` on Ubuntu). `rollback` returns to the previous local version **and its saves**. Updates are never automatic. The old batch installer's `UpdateServer.bat` has none of these checks.
 
 ## Safe maintenance sequence
 
@@ -29,7 +29,7 @@ The original Windows installer generates `UpdateServer.bat` to invoke SteamCMD f
 
 ## Scheduled maintenance
 
-Automatic updates, service restarts, backup retention, and maintenance locks are development goals. Verify the exact released behavior before enabling unattended jobs.
+Optional daily backups, startup and wipe schedules are available. Automatic updates are not. Read the platform guide before enabling unattended jobs.
 
 ## Weekly checklist
 

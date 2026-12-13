@@ -12,7 +12,7 @@
 - Decide whether your server will be local-only, LAN, or public internet-facing.
 - Choose a server identity, hostname, world size/seed, player limit, and ports.
 - Have your own SteamID64 available if you want owner permissions.
-- Have a strong, unique RCON password ready. Never use the sample password in production.
+- The preview does not offer RCON and needs no password from you. If you set up RCON yourself, use a long unique password.
 
 ## Preflight checklist
 
@@ -25,7 +25,7 @@
 
 ## Version awareness
 
-The original `Setup.bat` is Windows-only. Work toward a modern Ubuntu installer and unified server manager is underway in development branches. Check the [release page](https://github.com/djacidfx/Rust-Server-Installer/releases) for what is actually published.
+The Windows and Ubuntu installers on `main` are a development preview. The [release page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the older Windows-only batch installer.
 
 ## Terminology
 

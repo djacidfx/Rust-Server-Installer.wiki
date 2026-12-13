@@ -2,35 +2,35 @@
 
 [← Preparation](Requirements-and-Preparation) · [Configuration →](Server-Configuration)
 
-> **Not yet documented as a published release.** The default-branch README currently identifies the shipped installer as Windows-only. Ubuntu support is under active implementation and live qualification. These are preparation and verification steps, **not invented commands for an unmerged CLI**.
+> **Development preview** for vanilla servers. Use an isolated Ubuntu 24.04 LTS x86-64 machine with systemd, sudo and Python 3, with at least 20 GiB free under `/opt`.
 
-## Prepare the host
+## Install
 
-1. Use a supported Ubuntu release and update its security packages through your normal maintenance process.
-2. Create a dedicated, non-root account for the Rust server process where the installer supports it.
-3. Ensure sufficient disk space for SteamCMD, Rust binaries, world saves, logs, and backups.
-4. Confirm outbound network access to Steam distribution endpoints.
-5. Identify the server's intended game/query ports and check for conflicts.
-6. If hosting remotely, establish a safe administrative access method before modifying firewall rules.
-7. Choose backup storage and retention; test restoring a disposable world.
+1. Get the current source from the [repository](https://github.com/djacidfx/Rust-Server-Installer) and extract it. Open a terminal in that folder.
+2. Run:
 
-## Installation qualification checklist
+```bash
+sudo bash ubuntu-install.sh
+```
 
-Once an Ubuntu release is published, the documented installer should:
+3. Press Enter for **Install**, then Enter for **Quick Start**, and name the server. Leave the owner blank unless you have your own Steam64 ID.
+4. Quick Start keeps the game on this computer. Choose **Advanced** and `0.0.0.0` for network play only on a protected network.
+5. Read the preview and type `INSTALL`. Read the Steam license and decide whether to agree. The download can take several minutes.
+6. Start the server, then on the same PC press **F1** in Rust and enter `client.connect 127.0.0.1:28015`.
 
-- Check prerequisites and obtain explicit consent before installing system packages.
-- Download and verify SteamCMD and Rust Dedicated Server.
-- Configure a persistent server identity and permissions.
-- Generate usable start/stop/update/backup/wipe entry points.
-- Support safe startup/shutdown and preserve world saves across updates.
-- Provide an optional managed service, without uncontrolled restart loops.
-- Keep credentials out of world-readable files, logs, and command output.
-- Clearly distinguish manual wipes from scheduled automation.
-- Offer an offline-readable administrator handbook.
+The server runs as the unprivileged `rustserver` account under `/opt/rustserver`.
+
+## Manage
+
+Run `sudo rustctl` for the menu, or use a command: `status`, `logs`, `start`, `stop`, `restart`, `backup`, `snapshots`, `verify`, `restore`, `check`, `update`, `rollback`, `wipe`, `wipes`, `schedule`, `startup`, `retention`, `export`, `import` and `instances`. Stop waits for a new automatic save before shutting down, and leaves Rust running if none appears. A plain `systemctl stop` has no save check.
+
+## Several servers
+
+After the first install, add another with `sudo bash ubuntu-install.sh --instance NAME` and manage it with `sudo rustctl --instance NAME`. Each needs its own ports, disk space and memory.
 
 ## Modded servers on Ubuntu
 
-Oxide/uMod and Carbon require compatible Linux framework builds and correct server file permissions. The upcoming installer is intended to guide framework selection, but its final CLI and behavior have not been released. For now, use the framework publisher's current Linux instructions and verify framework initialization in the logs before adding plugins. See [modded setup](Modded-Server-Setup), [plugin sources](Plugin-Marketplaces), and [plugin installation](Installing-and-Configuring-Plugins).
+The Ubuntu installer supports vanilla servers only. To run Oxide/uMod or Carbon on Linux, follow the framework publisher's current Linux instructions on a server you manage yourself, and verify that the framework loads before adding plugins. See [modded setup](Modded-Server-Setup).
 
 ## Headless servers
 
@@ -42,6 +42,4 @@ Do not assume opening a host firewall port also configures an upstream router or
 
 ## Verification after installation
 
-Check the installed build, process ownership, log output, world-save creation, graceful stop/save behavior, service restart policy, backup restoration, and real client connectivity. If the script reports success but no world is saved, it is not done—it's just confident.
-
-See [Updates & maintenance](Updates-and-Maintenance) for a safe maintenance workflow.
+Check the installed build, log output, that a world save is created, stop and start behavior, a backup you have verified and restored, and a real client connection. The [Ubuntu guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/ubuntu/README.md) covers recovery.

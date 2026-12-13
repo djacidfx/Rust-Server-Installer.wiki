@@ -6,9 +6,11 @@
 
 **Map wipe:** Resets selected world/map save data. **Blueprint wipe:** Resets learned blueprint progress where supported. **Combined wipe:** Both. The exact files and behavior depend on server version, identity, and mod state. Never guess a deletion glob.
 
-## Current vs planned functionality
+## With the installer
 
-The original Windows installer generates `WipeServer.bat` with manual wipe choices. **Automated wipe scheduling is a planned capability of the next-generation manager**, not a verified feature of the published script.
+Stop the server, then use `wipe` (Windows menu or `WipeServer.bat`) or `sudo rustctl wipe map|blueprints|both`. You see the exact files, type a confirmation and get a verified safety backup first. Other player databases are kept.
+
+On Ubuntu every wipe also leaves a full identity copy in a `.wipe-*` folder under the game folder, which retention does not remove.
 
 ## Safe manual wipe
 
@@ -26,11 +28,17 @@ The original Windows installer generates `WipeServer.bat` with manual wipe choic
 
 Facepunch's [wipe timer](https://wiki.facepunch.com/rust/server-wipe-timer) tracks the announced wipe date and drives some in-game event timing. **It does not itself safely stop the server, create backups, delete the intended world files, or restart the server.** See [tags and wipe timer](Server-Tags-and-Wipe-Timer) for `PrintWipe` verification. Actual automated deletion remains a separate, opt-in manager feature under development.
 
-## Scheduling design (in development)
+## Scheduled wipes
 
-The requested manager is intended to support no automatic wipes, weekly, biweekly, monthly, and custom schedules; map-only, blueprint-only, and combined wipes; selected time zone; advance notifications where supported; backup-before-wipe; and post-wipe restart.
+Automatic wipes are **off** until you set one up with `wipes`. Choose weekly, biweekly, monthly or a number of days, then the first date, time and scope, and type the confirmation.
 
-**Automatic wipes must be opt-in.** Once explicitly authorized, unattended execution must not wait for a console prompt. If a required backup fails, destructive maintenance should stop unless the owner has knowingly selected a different policy.
+| | Windows | Ubuntu |
+| --- | --- | --- |
+| Runs | While you are signed in | As a system timer |
+| Running server | Must already be stopped | Stopped with a save check |
+| Restart afterwards | No | Optional, if it was running |
+
+Both require a verified backup before deleting anything, and a missed time is skipped. Warn players yourself. Check the history after each run.
 
 ## Forced wipes
 

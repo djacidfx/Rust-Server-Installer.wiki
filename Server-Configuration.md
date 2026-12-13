@@ -34,7 +34,7 @@ Procedural maps use a seed and world size. Custom maps may require a compatible 
 
 ## Multiple servers
 
-Assign each instance a distinct identity, installation directory or carefully isolated state, ports, logs, backup policy, and wipe policy. The new unified multi-server manager is a development objective, not a current published guarantee.
+Assign each instance a distinct identity, installation directory or carefully isolated state, ports, logs, backup policy, and wipe policy. Both preview installers can run several separate servers and refuse a save folder name or port that another one holds.
 
 ## Configuration safety
 

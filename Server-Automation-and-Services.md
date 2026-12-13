@@ -2,7 +2,7 @@
 
 [Home](Home) · [Backups](Backups-and-Recovery) · [Updates](Updates-and-Maintenance)
 
-**Status:** The new installer is implementing managed launchers, safe stop/save handling, and maintenance scheduling. This chapter explains platform concepts without inventing unreleased installer commands.
+**Status:** The preview installers provide launchers, save-checked stopping, daily backups, startup and wipe schedules. See [Windows](Windows-Installation) and [Ubuntu](Ubuntu-Installation). This chapter explains the underlying platform concepts.
 
 ## Ubuntu: systemd
 
@@ -20,7 +20,7 @@ Replace the placeholder with the real service name from your installed release. 
 
 ## Windows: services and Task Scheduler
 
-Use the released Windows manager's documented launcher/service integration when available. A scheduled task needs the correct working directory, least-privilege account, access to the intended files, a sensible retry policy, and log capture. Running a server as SYSTEM merely to avoid permissions troubleshooting is unsafe.
+The Windows manager's `startup`, `schedule` and `wipes` choices create per-user tasks that run only while you are signed in. A scheduled task needs the correct working directory, least-privilege account, access to the intended files, a sensible retry policy, and log capture. Running a server as SYSTEM merely to avoid permissions troubleshooting is unsafe.
 
 ## Scheduling rules
 

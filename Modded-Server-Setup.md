@@ -2,7 +2,7 @@
 
 [← Home](Home) · [Plugin sources →](Plugin-Marketplaces) · [Plugin installation →](Installing-and-Configuring-Plugins)
 
-> **Status:** The original Windows `Setup.bat` offers Oxide/uMod and Carbon selections. Those downloads and compatibility paths must be verified against the installed Rust build. The replacement Windows/Ubuntu wizard is **under development**, so prompts and paths may differ from this guide. Do not assume every plugin or framework is compatible.
+> **Status:** The Windows preview can switch a server between vanilla, Oxide/uMod and Carbon. This has not yet been proven on a real server, so treat your first attempt as a test. The Ubuntu installer supports vanilla only. Do not assume every plugin or framework is compatible.
 
 ## Community or Modded listing?
 
@@ -24,26 +24,20 @@ Before installing gameplay-changing plugins, read [Facepunch's server classifica
 4. Check whether your preferred plugins support your chosen framework and current Rust build. Do this **before buying** anything.
 5. Have a separate backup location ready. Leave RCON disabled unless you can configure it securely.
 
-## 3. Windows: use the current installer
+## 3. Windows: add a framework
 
-1. Download and inspect `Setup.bat` from the [repository](https://github.com/djacidfx/Rust-Server-Installer).
-2. Run it in a suitable Windows Command Prompt.
-3. Select SteamCMD and Rust installation locations, then **main** or **staging**. Main is generally the sensible first choice; staging compatibility may lag.
-4. At the framework selection step, choose **Oxide/uMod** or **Carbon**, only after checking the current download and compatibility information from its official site.
-5. Complete server name, identity, map, ports, player count, optional administrator ID, and RCON questions.
-6. Before launching, inspect `StartServer.bat`, `UpdateServer.bat`, `WipeServer.bat`, and `server/<identity>/cfg/server.cfg`. Protect secrets and correct invalid values.
-7. Start with `StartServer.bat` and inspect console output for the framework's initialization messages. If the framework did not load, **stop**—a vanilla Rust process starting is not proof that your modded server works.
-8. Verify that the framework's expected plugin/configuration directories were created. See [plugin installation](Installing-and-Configuring-Plugins).
-9. Install **one small, trusted plugin**, start/reload it using the framework's documented command, and confirm it works.
-10. Test with a real Rust client, then take a known-good backup before adding more plugins.
+1. Install and start a vanilla server first ([Windows installation](Windows-Installation)). The framework switch works on the stable build only.
+2. Stop the server, open `OpenServerManager.bat` and choose `framework`, then `oxide` or `carbon`.
+3. The installer downloads the project's official GitHub release, checks it against the digest GitHub records, builds a fresh server, keeps your world and retains the previous installation for `rollback`.
+4. Start the server and read the console and logs for the framework's initialization messages. A vanilla process starting is not proof that the framework loaded.
+5. Install **one small, trusted plugin** and confirm it works. See [plugin installation](Installing-and-Configuring-Plugins).
+6. Test with a real Rust client, then back up the world and copy the `oxide` or `carbon` folder separately.
 
-**Important:** The original script is not a guaranteed dependency repair tool, secure secret manager, or safe re-runnable manager. Do not rerun it over a live server without backups.
+`update` reinstalls the current framework and carries its plugin folder. Choose `framework`, then `none`, to return to vanilla.
 
-## 4. Ubuntu: development installer or manual framework workflow
+## 4. Ubuntu
 
-The Ubuntu wizard is not yet a published stable release. When it becomes available, use its documented framework-selection screen, inspect the chosen download URL/version, and verify that its generated launchers load the framework. Until then, a knowledgeable administrator can install Rust Dedicated Server via the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and follow the framework publisher's **current Linux installation instructions**. Avoid blindly copying Windows binaries or undocumented commands.
-
-For a headless host: use a dedicated unprivileged service account, verify file ownership, keep framework/config files readable only by appropriate users, and use service logs to confirm startup.
+The Ubuntu installer does not add frameworks. To run one on Linux, install the server yourself following the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and the framework publisher's current Linux instructions. Use a dedicated unprivileged account and check the logs to confirm startup.
 
 ## 5. Convert an existing vanilla server
 

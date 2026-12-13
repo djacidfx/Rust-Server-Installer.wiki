@@ -1,49 +1,49 @@
-# Windows installation — current published installer
+# Windows installation
 
 [← Preparation](Requirements-and-Preparation) · [Configuration →](Server-Configuration)
 
-## Current status
+> **Development preview.** Windows 11 x64 has partial native test coverage. A full real-server run on Windows has not been completed. Use a test PC and data you can afford to lose.
 
-The default branch contains the original Windows `Setup.bat`. A modernized Windows installer and management interface are under development; the instructions below describe the **current published script**, not unmerged features.
+## Requirements
+
+Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backups, internet access, 64-bit PowerShell (PowerShell 7 is preferred, Windows PowerShell 5.1 works) and an ordinary user account. Do not run the wizard as administrator.
 
 ## Guided first-time installation
 
-1. Open the [repository](https://github.com/djacidfx/Rust-Server-Installer) or [releases](https://github.com/djacidfx/Rust-Server-Installer/releases) and obtain the intended version of `Setup.bat`.
-2. Inspect the script, especially download endpoints, selected install directories, and destructive operations.
-3. Back up any existing installation before using a directory already containing server files.
-4. Open Command Prompt and launch `Setup.bat` with the permissions appropriate for your chosen directory. Do not disable security controls globally just to run it.
-5. Choose a SteamCMD location (the original script suggests `C:\SteamCMD`).
-6. Choose the main or staging Rust branch and an installation location (the original script suggests `C:\RustServer` or `C:\RustStagingServer`).
-7. Select a supported mod framework if desired. Compatibility with current Rust versions must be verified; vanilla is the simplest first test.
-8. Choose procedural or custom-map settings, server name, description, identity, ports, player count, and RCON settings.
-9. Optionally enter your SteamID64 for owner access.
-10. Inspect generated configuration and launchers. Replace example secrets with unique values.
-11. Run `StartServer.bat`; the first world generation may take time. Watch the console for startup errors.
-12. Open Rust, press **F1**, and connect locally with `client.connect localhost:28015` **only if** you kept game port 28015.
-13. For external players, follow [Networking & connections](Networking-and-Connections).
+1. Get the current source from the [repository](https://github.com/djacidfx/Rust-Server-Installer) (**Code → Download ZIP**). Before extracting, right-click the ZIP, choose **Properties**, tick **Unblock** if it is shown, and select OK.
+2. Extract into a folder only you control, and double-click the included **Setup.bat**.
+3. A new Windows PC refuses scripts until a setting is chosen. When nobody has chosen one, Setup and the launchers allow the installer's own scripts for their window only; no setting is saved. A setting chosen by you or your administrator is left in charge. See [Troubleshooting](Troubleshooting).
+4. Choose **Install**. Press Enter to use the `WildCatRustServer` folder under your private LocalAppData folder.
+5. Press Enter for **Quick Start**, then name the server. Leave the owner blank unless you have your own Steam64 ID. For LAN play choose **Advanced** and select network play only on a protected network.
+6. Review the settings. SteamCMD and the server download into your private folder. Only the verified Microsoft runtime asks for elevation, if it is needed.
+7. Start the server. The first world can take several minutes.
+8. Open Rust, press **F1** and enter `client.connect 127.0.0.1:28015`, using your game port if you changed it. For other players see [Networking and connections](Networking-and-Connections).
 
-## Want a modded server?
+## Managing the server
 
-At the framework-selection step, choose Oxide/uMod or Carbon only after verifying current Rust compatibility and the framework's official download instructions. **Confirm the framework loads successfully before installing plugins.** Follow the complete [modded server installation guide](Modded-Server-Setup), [plugin sources](Plugin-Marketplaces), and [plugin installation](Installing-and-Configuring-Plugins). The original script's framework download endpoints are not guaranteed to remain current.
+Use the `.bat` files in the installed server folder.
 
-## Generated launchers
+| File | Purpose |
+| --- | --- |
+| `OpenServerManager.bat` | The full menu |
+| `StartServer.bat`, `StopServer.bat`, `RestartServer.bat` | Lifecycle |
+| `BackupServer.bat`, `RestoreServer.bat` | Backups |
+| `UpdateServer.bat` | Validated update with a way back |
+| `WipeServer.bat` | **Destructive** map or blueprint wipe, after a verified backup |
+| `ConfigureServer.bat` | Name, description, player limit, address and backup retention |
 
-| File | Current purpose | Caution |
-| --- | --- | --- |
-| `StartServer.bat` | Starts the configured server | Inspect arguments and credential handling |
-| `UpdateServer.bat` | Updates Rust and may offer mod steps | Back up first |
-| `WipeServer.bat` | Manual map/blueprint wipe choices | **Destructive**; review targets and back up |
-| `server/<identity>/cfg/server.cfg` | Server settings | Protect credentials |
-| `server/<identity>/cfg/users.cfg` | Owner/moderator records | Verify SteamID64 |
+To stop, type `server.save` in the server console, wait for `Saving complete`, then type `quit` within 30 seconds. The manager reports success only when it can see a fresh save.
 
-## Re-running setup
+Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list` and `upgrade`. The [Windows guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/windows/README.md) explains each one.
 
-**Do not assume the original `Setup.bat` is a safe configuration editor.** Its prompts may target an existing installation directory. The modernized re-runnable management interface is being developed. Until released, back up and inspect generated files before making changes.
+## Running setup again
+
+Setup recognizes a server it manages and opens management. Choose a new folder name for another server. It never imports or changes an older batch installation; see [Server migration](Server-Migration).
 
 ## First-run acceptance
 
-Confirm the process remains running, the console reports successful startup, a world save is created, the intended game port is reachable locally, and an actual Rust client can connect. Local startup does **not** prove public internet reachability.
+Confirm that the server stays running, a world save is created and a Rust client can connect. A successful local start does **not** prove that internet players can reach you.
 
-## Problems?
+## The older batch installer
 
-See [Troubleshooting](Troubleshooting). Don't solve a file-permissions problem by granting Everyone full control of the entire drive.
+The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone `Setup.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by the preview. If you already use it, back up its identity folder before any change.

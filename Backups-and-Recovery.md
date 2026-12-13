@@ -2,7 +2,19 @@
 
 [← Security](Security-and-Administrators) · [Wipes →](Wipes-and-Scheduling)
 
-> **Status:** The original Windows installer does not promise an integrated, verified automatic backup system. Backup automation and restoration are being developed and qualified.
+> **Development preview.** Both installers make SHA-256 verified copies of a stopped server's identity folder. Real-server restore drills are still being qualified, so test a restore yourself.
+
+## Using the installer
+
+| Task | Windows (menu or `.bat`) | Ubuntu |
+| --- | --- | --- |
+| Back up (stop first) | `backup` | `sudo rustctl backup` |
+| List and check | `snapshots`, `verify` | `sudo rustctl snapshots`, `sudo rustctl verify ID` |
+| Restore | `restore` | `sudo rustctl restore ID` |
+| Copy to another disk | `export`, `import` | `sudo rustctl export ID FOLDER`, `sudo rustctl import FOLDER` |
+| Keep a limited number | `edit` | `sudo rustctl retention` |
+
+Every copy is kept unless you turn retention on. A restore first makes a safety copy and then replaces the whole identity, including admin roles. Copies contain passwords and player data, so keep them private. Plugin folders are not included.
 
 ## What to protect
 
@@ -35,6 +47,6 @@ For active servers, consider daily backups plus backups before updates, wipes, m
 6. Restore to the intended target only after validating the result.
 7. Re-enable maintenance schedules and verify the next run.
 
-## Automation acceptance checklist
+## Scheduled backups
 
-When the modern manager is released, verify it supports backup-before-wipe, backup-before-update, retention, low-disk warnings, operation locking, and failed-backup safeguards. Do not assume these protections exist in the current `WipeServer.bat`.
+`schedule` (Windows) and `sudo rustctl schedule` (Ubuntu) add an optional daily backup at 04:00. A running server is skipped, so check that backups are actually being made.

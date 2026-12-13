@@ -1,13 +1,13 @@
 # WildCat Studio Rust Server Installer — Administrator Wiki
 
-> **Active development.** This documentation distinguishes the existing Windows `Setup.bat` from the next-generation Windows/Ubuntu tooling under qualification. A feature described as *planned* is not a promise that it works today. The server does not care about your optimism.
+> **Active development — not yet release-ready.** These pages describe the Windows and Ubuntu installers on the repository's `main` branch, which are a development preview for isolated testing. The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the older standalone batch installer; it behaves differently and is covered at the end of [Windows installation](Windows-Installation).
 
 Welcome! This is the operations manual for installing, configuring, securing, updating, backing up, and eventually automating a Rust dedicated server without having to become a part-time archaeologist of forum posts.
 
 ## Start here
 
 1. **New administrator?** Follow the complete [first-server walkthrough](First-Server-Walkthrough), then review [requirements and preparation](Requirements-and-Preparation).
-2. Follow [Windows installation](Windows-Installation) for the current published batch installer. [Ubuntu installation](Ubuntu-Installation) documents the development track and what to verify before using it.
+2. Follow [Windows installation](Windows-Installation) or [Ubuntu installation](Ubuntu-Installation).
 3. Review [Server configuration](Server-Configuration), then [Networking and connections](Networking-and-Connections).
 4. Set up [Security and administrators](Security-and-Administrators) and [Backups and recovery](Backups-and-Recovery) **before** making destructive changes.
 5. Read [Wipes and scheduling](Wipes-and-Scheduling) before trusting a schedule with your players' bases.
@@ -36,9 +36,9 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 - [Logs and incident response](Logs-and-Incident-Response) — diagnosing failures and preserving evidence.
 - [Glossary and FAQ](Glossary-and-FAQ) — beginner terminology and common questions.
 
-## What ships today?
+## What the preview does
 
-The default-branch README documents the original Windows `Setup.bat`, which guides SteamCMD installation, server installation, configuration, and generation of `StartServer.bat`, `UpdateServer.bat`, and `WipeServer.bat`. The new cross-platform manager, unattended maintenance, backup automation, and polished handbook are **in development**; do not assume a feature is released because it has an open PR.
+Both installers set up a vanilla server through SteamCMD, then give you a menu to start, stop, update, back up, restore, wipe and schedule maintenance, and to run several separate servers. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has not been proven on a real server. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Full real-server qualification is still outstanding.
 
 ## Common questions
 
@@ -46,7 +46,7 @@ The default-branch README documents the original Windows `Setup.bat`, which guid
 
 **Does the installer configure my router?** No. Router access is outside the machine and must not be silently modified.
 
-**Can I wipe automatically?** Scheduled wipes are a development objective. The original Windows launcher supports manual destructive wipe choices; review and back up before running it.
+**Can I wipe automatically?** Yes, as an opt-in schedule in the preview. It is off until you set it up. Read [Wipes and scheduling](Wipes-and-Scheduling) first.
 
 **Is this an official Rust product?** No. This is an independent community utility, not endorsed by Facepunch Studios or Valve.
 

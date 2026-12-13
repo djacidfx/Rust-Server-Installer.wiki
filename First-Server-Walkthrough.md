@@ -2,7 +2,7 @@
 
 [Home](Home) · [Windows](Windows-Installation) · [Ubuntu](Ubuntu-Installation) · [Modded setup](Modded-Server-Setup)
 
-**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. The original Windows installer is the currently published implementation; the new Windows/Ubuntu wizard is under development.
+**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. It uses the Windows and Ubuntu installers on `main`, a development preview.
 
 ## 0. Decide where the server will run
 
@@ -21,9 +21,9 @@
 
 ## 2. Install
 
-**Windows (current published):** Download and inspect [Setup.bat](https://github.com/djacidfx/Rust-Server-Installer/blob/main/Setup.bat), run it in Command Prompt, select SteamCMD and an empty Rust directory, main branch, framework, map, hostname, identity, ports, and admin ID. See [Windows installation](Windows-Installation). The current script is **not** a fully tested prerequisite installer.
+**Windows:** Follow [Windows installation](Windows-Installation): unblock the ZIP, extract it, double-click `Setup.bat` and take Quick Start.
 
-**Ubuntu (development):** Use the published Ubuntu installer only after a qualified release exists. Until then, use the official [SteamCMD Linux procedure](https://wiki.facepunch.com/rust/Creating-a-server) with a dedicated non-root account. Do not assume an unreleased wizard's command names. See [Ubuntu installation](Ubuntu-Installation).
+**Ubuntu:** Follow [Ubuntu installation](Ubuntu-Installation): run `sudo bash ubuntu-install.sh` and take Quick Start.
 
 SteamCMD installs Rust Dedicated Server using app **258550**, anonymously. You need a Rust-owning Steam account to join as a player, not to download the dedicated server.
 
@@ -38,18 +38,11 @@ SteamCMD installs Rust Dedicated Server using app **258550**, anonymously. You n
 
 ## 4. Become the owner
 
-From the trusted server console or protected RCON:
-
-```text
-ownerid 7656119XXXXXXXXXX "YourName"
-writecfg
-```
-
-Use your **real 17-digit SteamID64**, reconnect, and verify permissions. See [console commands](Server-Console-Reference) and [RCON](RCON-and-Remote-Administration).
+Stop the server, then add your **real 17-digit SteamID64**. On Windows open `OpenServerManager.bat`, choose `admin`, answer `ownerid` and your ID. On Ubuntu run `sudo rustctl admin ownerid YOUR_STEAM64_ID`. Start the server, reconnect and check your permissions.
 
 ## 5. Save, back up, and test restore
 
-Gracefully save and stop the server; copy the entire identity directory plus framework configuration/data if modded. Store it separately and restore a copy into a disposable installation. See [backups](Backups-and-Recovery). A backup that nobody has restored is a theory.
+Stop the server, then use the installer's **backup** and **verify**. Use **export** to keep a copy on another disk. Framework plugins and their data are not part of identity backups, so copy them separately. Test a restore on a disposable server. See [backups](Backups-and-Recovery). A backup that nobody has restored is a theory.
 
 ## 6. Make it public — optional
 

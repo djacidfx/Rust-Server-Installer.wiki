@@ -28,7 +28,7 @@ Check destination capacity, permissions, file locks, save consistency, and reten
 
 ## Windows PowerShell restrictions
 
-The modernized Windows implementation must respect execution policies and signing requirements. Do not change machine-wide execution policy as a quick fix; use supported launchers and documented permissions.
+A new PC has no script setting; the installer launchers then allow its own scripts for their window only. If a chosen setting blocks them, ask your administrator on a work or school PC. On your own PC, `Get-ExecutionPolicy -List` shows which line sets it. "Not digitally signed" means the files are still marked as downloaded: unblock the ZIP and extract it again. Do not change the machine-wide setting as a quick fix.
 
 ## Ubuntu service won't start
 
