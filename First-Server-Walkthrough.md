@@ -46,7 +46,7 @@ Stop the server, then use the installer's **backup** and **verify**. Use **expor
 
 ## 6. Make it public — optional
 
-Give the host a stable LAN IP or DHCP reservation. Forward the **game and query UDP ports** to that host; restrict RCON TCP to trusted administrators only. Test from outside the LAN. If the ISP uses CGNAT, ordinary router forwarding may not work. See [networking](Networking-and-Connections).
+Give the host a stable LAN IP or DHCP reservation. Forward the **game and query UDP ports** to that host; keep RCON TCP closed. The preview installers do not use it. Test from outside the LAN. If the ISP uses CGNAT, ordinary router forwarding may not work. See [networking](Networking-and-Connections).
 
 ## 7. Add plugins only after baseline works
 
