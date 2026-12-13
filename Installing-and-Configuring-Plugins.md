@@ -68,9 +68,9 @@ Disable/unload it using the framework's documented command, then remove its exec
 
 ## Debugging
 
-**Plugin not loading:** Wrong framework, unsupported build, incorrect directory, missing dependency, malformed source, or insufficient file permissions.  
-**Plugin loads but commands fail:** Missing permission grant, incorrect command syntax, command conflict, or wrong player identity.  
-**Settings reset:** Invalid JSON, wrong config file, or plugin migration behavior.  
+**Plugin not loading:** Wrong framework, unsupported build, incorrect directory, missing dependency, malformed source, or insufficient file permissions.
+**Plugin loads but commands fail:** Missing permission grant, incorrect command syntax, command conflict, or wrong player identity.
+**Settings reset:** Invalid JSON, wrong config file, or plugin migration behavior.
 **Performance worsens:** Disable recently added plugins individually in a test environment; inspect logs and server metrics.
 
 See [permissions and commands](Plugin-Permissions-and-Commands) and [troubleshooting](Troubleshooting).

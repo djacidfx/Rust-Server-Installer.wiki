@@ -4,10 +4,14 @@
 
 > **Status:** The original Windows `Setup.bat` offers Oxide/uMod and Carbon selections. Those downloads and compatibility paths must be verified against the installed Rust build. The replacement Windows/Ubuntu wizard is **under development**, so prompts and paths may differ from this guide. Do not assume every plugin or framework is compatible.
 
+## Community or Modded listing?
+
+Before installing gameplay-changing plugins, read [Facepunch's server classification policy](Community-vs-Modded-Servers). Administrative-only plugins may be permitted under Community, but gathering changes, kits, and player-facing UI generally require Modded. Do not assume choosing a framework automatically settles your listing obligations.
+
 ## 1. Decide what you are building
 
-**Vanilla:** No plugin framework. Best for your first server and for establishing a baseline.  
-**Oxide/uMod:** A plugin framework with a large existing Rust plugin ecosystem. Plugins commonly use C# source files.  
+**Vanilla:** No plugin framework. Best for your first server and for establishing a baseline.
+**Oxide/uMod:** A plugin framework with a large existing Rust plugin ecosystem. Plugins commonly use C# source files.
 **Carbon:** An alternative framework with its own compatibility, extension, and administration capabilities. Verify each plugin and extension against the framework version you actually install.
 
 **Choose one framework for a given installation unless official compatibility instructions explicitly support a different arrangement.** Do not drop both frameworks' runtime files into one folder and hope they negotiate custody of the server.
