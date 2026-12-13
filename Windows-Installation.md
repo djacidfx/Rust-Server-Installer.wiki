@@ -2,11 +2,11 @@
 
 [← Preparation](Requirements-and-Preparation) · [Configuration →](Server-Configuration)
 
-> **Development preview.** Windows 11 x64 has partial native test coverage. A full real-server run on Windows has not been completed. Use a test PC and data you can afford to lose.
+> **Development preview.** Windows 11 x64 has been tested with a real Rust server, on one test computer with the server set up for that computer only. Player connections, internet hosting and standard (non-administrator) accounts have not been tested. Use a test PC and data you can afford to lose.
 
 ## Requirements
 
-Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backups, internet access, 64-bit PowerShell (PowerShell 7 is preferred; Windows PowerShell 5.1 is accepted but not yet verified with a real server) and an ordinary user account. Do not run the wizard as administrator.
+Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backups, internet access, 64-bit PowerShell (PowerShell 7 is preferred; the Windows PowerShell 5.1 that comes with Windows also works) and an ordinary user account. Do not run the wizard as administrator.
 
 ## Guided first-time installation
 

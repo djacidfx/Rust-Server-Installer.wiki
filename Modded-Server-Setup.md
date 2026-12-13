@@ -2,7 +2,7 @@
 
 [← Home](Home) · [Plugin sources →](Plugin-Marketplaces) · [Plugin installation →](Installing-and-Configuring-Plugins)
 
-> **Status:** The Windows preview can switch a server between vanilla, Oxide/uMod and Carbon. This has not yet been proven on a real server, so treat your first attempt as a test. The Ubuntu installer supports vanilla only. Do not assume every plugin or framework is compatible.
+> **Status:** The Windows preview can switch a server between vanilla, Oxide/uMod and Carbon. Both have been installed on a real Windows server and loaded a small test plugin. Third-party plugins have not been tested, so treat your first attempt as a test. The Ubuntu installer supports vanilla only. Do not assume every plugin or framework is compatible.
 
 ## Community or Modded listing?
 

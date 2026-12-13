@@ -38,7 +38,7 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 
 ## What the preview does
 
-Both installers set up a vanilla server through SteamCMD, then give you a menu to start, stop, update, back up, restore, wipe and schedule maintenance, and to run several separate servers. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has not been proven on a real server. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Full real-server qualification is still outstanding.
+Both installers set up a vanilla server through SteamCMD, then give you a menu to start, stop, update, back up, restore, wipe and schedule maintenance, and to run several separate servers. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing on a real server. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Full real-server qualification is still outstanding, including player connections and internet hosting.
 
 ## Common questions
 
