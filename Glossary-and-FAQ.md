@@ -8,6 +8,10 @@
 
 ## FAQ
 
+**Where is the illustrated guide?** The [online Administrator Handbook](https://wildcatstudio.us/rust-server-installer/handbook/).
+
+**Can an Ubuntu Rust server run Oxide/uMod or Carbon?** Yes. 2.0.0-rc.1 of this installer just does not automate it there yet. See [release status](Release-Status).
+
 **Do I need to own Rust to download the dedicated server?** SteamCMD supports anonymous dedicated-server downloads; playing as a client requires the game.
 
 **Can I host on the same PC I play on?** Yes for testing if resources allow; performance and uptime may suffer.

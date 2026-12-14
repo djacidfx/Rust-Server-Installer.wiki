@@ -4,7 +4,7 @@
 
 ## With the installer
 
-Stop the server, then `check` to compare builds and `update` to stage a fresh validated copy (`sudo rustctl check` and `sudo rustctl update` on Ubuntu). `rollback` returns to the previous local version **and its saves**. Updates are never automatic. The old batch installer's `UpdateServer.bat` has none of these checks.
+Stop the server, then `check` to compare builds and `update` to stage a fresh validated copy (`sudo rustctl check` and `sudo rustctl update` on Ubuntu). `rollback` returns to the previous local version **and its saves**. Updates are never automatic. On Windows, `update` carries the current framework's plugin folder; [switching frameworks does not](Release-Status). The old batch installer's `UpdateServer.bat` has none of these checks.
 
 ## Safe maintenance sequence
 

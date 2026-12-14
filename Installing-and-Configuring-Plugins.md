@@ -2,6 +2,8 @@
 
 [← Sources](Plugin-Marketplaces) · [Permissions →](Plugin-Permissions-and-Commands)
 
+> **Installer users (2.0.0-rc.1):** the manager does not manage plugins. Backups do not include them, and switching frameworks leaves them behind. See [known issues](Release-Status). On Ubuntu, adding a framework by hand to a managed server stops the manager updating it.
+
 ## Identify the framework and plugin type first
 
 Rust plugins are not all installed in the same way. Common Oxide/uMod plugins are C# `.cs` files placed in the framework's plugin directory (commonly `oxide/plugins/`). Carbon may support compatible plugins and also has its own directories and loader conventions; **follow your installed Carbon version's official instructions**. Binary extensions, maps, and external services have different installation procedures.

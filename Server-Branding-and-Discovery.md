@@ -2,6 +2,8 @@
 
 [Home](Home) · [Networking](Networking-and-Connections) · [Community vs Modded](Community-vs-Modded-Servers)
 
+> **Installer users (2.0.0-rc.1):** `edit` changes the name and description. Website and header image are not settings the installers offer.
+
 ## Player-facing basics
 
 Choose a truthful, recognizable hostname. Describe map size, wipe policy, gameplay rules, rates, PvE/PvP status, and contact method. Keep a consistent identity across the game browser, community channels, and website.

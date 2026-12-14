@@ -2,7 +2,7 @@
 
 [Home](Home) · [Windows](Windows-Installation) · [Ubuntu](Ubuntu-Installation) · [Modded setup](Modded-Server-Setup)
 
-**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. It uses the Windows and Ubuntu installers, version 2.0.0; see [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md).
+**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. It uses the Windows and Ubuntu installers, version 2.0.0-rc.1, a release candidate; the [online handbook](https://wildcatstudio.us/rust-server-installer/handbook/) shows the same journey with screenshots. See [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md).
 
 ## 0. Decide where the server will run
 
@@ -42,7 +42,7 @@ Stop the server, then add your **real 17-digit SteamID64**. On Windows open `Ope
 
 ## 5. Save, back up, and test restore
 
-Stop the server, then use the installer's **backup** and **verify**. Use **export** to keep a copy on another disk. Framework plugins and their data are not part of identity backups, so copy them separately. Test a restore on a disposable server. See [backups](Backups-and-Recovery). A backup that nobody has restored is a theory.
+Stop the server (on Ubuntu with `sudo rustctl stop`; in 2.0.0-rc.1 a reboot does not save the world), then use the installer's **backup** and **verify**. Use **export** to keep a copy on another disk. Framework plugins and their data are not part of identity backups, so copy them separately. Test a restore on a disposable server. See [backups](Backups-and-Recovery). A backup that nobody has restored is a theory.
 
 ## 6. Make it public — optional
 

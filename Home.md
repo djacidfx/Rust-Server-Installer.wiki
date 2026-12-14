@@ -2,6 +2,8 @@
 
 > **Version 2.0.0-rc.1 is a release candidate.** Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md) and keep verified backups. Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1). GitHub still labels the older 2023 batch installer "Latest"; it is a different program that behaves differently; see the end of [Windows installation](Windows-Installation).
 
+**[Online Administrator Handbook](https://wildcatstudio.us/rust-server-installer/handbook/)** (pictures, searchable) · **[Product page](https://wildcatstudio.us/rust-server-installer/)** · **[Release status and known issues](Release-Status)**
+
 Welcome! This is the operations manual for installing, configuring, securing, updating, backing up, and eventually automating a Rust dedicated server without having to become a part-time archaeologist of forum posts.
 
 ## Start here
@@ -15,7 +17,7 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 
 ## Build your first modded Rust server
 
-**Want plugins? Start here:** [Modded server setup](Modded-Server-Setup) walks through framework selection during Windows installation, Ubuntu considerations, verification, and converting an existing vanilla server. Then use [free and paid plugin marketplaces](Plugin-Marketplaces), [plugin installation and configuration](Installing-and-Configuring-Plugins), [permissions and commands](Plugin-Permissions-and-Commands), and [modded server operations](Modded-Server-Operations).
+**Want plugins? Start here:** [Modded server setup](Modded-Server-Setup) walks through adding a framework after a Windows installation, the Linux position, verification, and converting an existing vanilla server. Then use [free and paid plugin marketplaces](Plugin-Marketplaces), [plugin installation and configuration](Installing-and-Configuring-Plugins), [permissions and commands](Plugin-Permissions-and-Commands), and [modded server operations](Modded-Server-Operations).
 
 > Free plugins can be excellent. Paid plugins can be excellent. Neither is a substitute for reading the installation instructions, unfortunately.
 
@@ -38,7 +40,7 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 
 ## What the installer does
 
-Windows and Ubuntu each have their own download. Setup installs a vanilla server through SteamCMD, can finish an interrupted installation, and gives you a manager with a dashboard and grouped menu to start, stop, update, back up, restore, wipe and schedule maintenance, clean up old version copies, upgrade the manager itself and run several separate servers. Screens can be enhanced, classic or plain. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Player connections and internet hosting have not been tested.
+Windows and Ubuntu each have their own download. Setup installs a vanilla server through SteamCMD, can finish an interrupted installation, and gives you a manager with a dashboard and grouped menu to start, stop, update, back up, restore, wipe and schedule maintenance, clean up old version copies, upgrade the manager itself and run several separate servers. Screens can be enhanced, classic or plain. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing. In 2.0.0-rc.1 the Ubuntu setup installs vanilla procedural servers. Linux Rust servers do run Oxide/uMod and Carbon; this version just does not automate them on Ubuntu. See [release status](Release-Status). Remote console (RCON) access is not provided. Player connections and internet hosting have not been tested.
 
 ## Common questions
 

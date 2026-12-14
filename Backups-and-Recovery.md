@@ -14,7 +14,7 @@
 | Copy to another disk | `export`, `import` | `sudo rustctl export ID FOLDER`, `sudo rustctl import FOLDER` |
 | Keep a limited number | `edit` | `sudo rustctl retention` |
 
-Every copy is kept unless you turn retention on. A restore first makes a safety copy and then replaces the whole identity, including admin roles. Copies contain passwords and player data, so keep them private. Plugin folders are not included.
+Every copy is kept unless you turn retention on. A restore first makes a safety copy and then replaces the whole identity, including admin roles. Copies contain passwords and player data, so keep them private. Plugin folders are not included in 2.0.0-rc.1: copy `oxide` or `carbon` yourself, especially [before switching frameworks](Release-Status).
 
 ## What to protect
 

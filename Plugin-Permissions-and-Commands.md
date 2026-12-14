@@ -2,6 +2,8 @@
 
 [← Plugin installation](Installing-and-Configuring-Plugins) · [Security →](Security-and-Administrators)
 
+> **Installer users (2.0.0-rc.1):** the manager has no server console. Grant owner and moderator with `admin` (Windows) or `sudo rustctl admin` (Ubuntu) while the server is stopped.
+
 ## Two different permission systems
 
 **Rust server ownership/moderation** is managed using Rust's server console and SteamID64. **Plugin permissions** are controlled by the selected framework and plugin. Being a server owner does not guarantee that every custom plugin command is configured correctly.

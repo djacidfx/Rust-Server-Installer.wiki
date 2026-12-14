@@ -2,7 +2,9 @@
 
 [← Home](Home) · [Plugin sources →](Plugin-Marketplaces) · [Plugin installation →](Installing-and-Configuring-Plugins)
 
-> **Status:** The Windows manager can switch a server between vanilla, Oxide/uMod and Carbon. Both have been installed on a real Windows server and loaded a small test plugin. Third-party plugins have not been tested, so treat your first attempt as a test. The Ubuntu installer supports vanilla only. Do not assume every plugin or framework is compatible.
+> **Status:** The Windows manager can switch a server between vanilla, Oxide/uMod and Carbon. Both have been installed on a real Windows server and loaded a small test plugin. Third-party plugins have not been tested, so treat your first attempt as a test. Linux Rust servers, Ubuntu included, run Oxide/uMod and Carbon, but 2.0.0-rc.1 does not automate them on Ubuntu. Do not assume every plugin or framework is compatible.
+
+> **Switching frameworks in 2.0.0-rc.1 does not carry plugins, settings or data,** and the prompt does not say so. Copy the `oxide` or `carbon` folder first. Carbon's own updater is also left on. Details: [known issues](Release-Status).
 
 ## Community or Modded listing?
 
@@ -33,11 +35,11 @@ Before installing gameplay-changing plugins, read [Facepunch's server classifica
 5. Install **one small, trusted plugin** and confirm it works. See [plugin installation](Installing-and-Configuring-Plugins).
 6. Test with a real Rust client, then back up the world and copy the `oxide` or `carbon` folder separately.
 
-`update` reinstalls the current framework and carries its plugin folder. Choose `framework`, then `none`, to return to vanilla.
+`update` reinstalls the current framework and carries its plugin folder. Choose `framework`, then `none`, to return to vanilla; copy your plugin folder first, because it does not come along.
 
 ## 4. Ubuntu
 
-The Ubuntu installer does not add frameworks. To run one on Linux, install the server yourself following the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and the framework publisher's current Linux instructions. Use a dedicated unprivileged account and check the logs to confirm startup.
+In 2.0.0-rc.1 the Ubuntu installer does not add frameworks ([automation is built but not released](Release-Status)). To run one on Linux now, install the server yourself following the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and the framework publisher's current Linux instructions. Use a dedicated unprivileged account and check the logs to confirm startup.
 
 ## 5. Convert an existing vanilla server
 
@@ -45,7 +47,7 @@ The Ubuntu installer does not add frameworks. To run one on Linux, install the s
 2. Record the Rust build, server identity, map source, and plugins (if any).
 3. Gracefully stop and verify a world save.
 4. Make a **verified** backup of the full identity directory and server configuration.
-5. On a server the Windows installer manages, use `framework` as in section 3. Do not copy framework files in by hand: the manager then refuses `framework` and `update`. On a server you manage yourself, follow the framework's official instructions without deleting the identity directory.
+5. On a server the Windows installer manages, use `framework` as in section 3. Copy any existing `oxide` or `carbon` folder somewhere safe first. Do not copy framework files in by hand: the manager then refuses `framework` and `update`. On a server you manage yourself, follow the framework's official instructions without deleting the identity directory.
 6. Start and verify the existing world loads and framework initialization succeeds.
 7. Add plugins individually; check dependencies and configuration.
 8. Test owner permissions and client login; if anything fails, restore your backup.

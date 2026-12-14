@@ -2,6 +2,16 @@
 
 [← Maintenance](Updates-and-Maintenance) · [Home](Home)
 
+Check [known issues](Release-Status) first. It may not be you.
+
+## Missing progress after a reboot (Ubuntu)
+
+In 2.0.0-rc.1 a reboot, shutdown or `systemctl stop` does not save the world. Run `sudo rustctl stop` first.
+
+## Plugins vanished after switching frameworks (Windows)
+
+Do not run `update`, `framework` or `cleanup` yet. The old files are in `previous\game`. See [known issues](Release-Status).
+
 ## SteamCMD download fails
 
 Check outbound network access, disk space, destination permissions, Steam distribution availability, and the exact failing URL/status. Avoid bypassing TLS verification. Retry only after identifying the cause.
@@ -28,7 +38,7 @@ Check destination capacity, permissions, file locks, save consistency, and reten
 
 ## Windows PowerShell restrictions
 
-A new PC has no script setting; the installer launchers then allow its own scripts for their window only. If a chosen setting blocks them, ask your administrator on a work or school PC. On your own PC, `Get-ExecutionPolicy -List` shows which line sets it; run it in PowerShell 7 if that is installed, because the two editions keep separate settings. See [Scripts are blocked](https://github.com/djacidfx/Rust-Server-Installer/blob/main/windows/README.md#scripts-are-blocked). "Not digitally signed" means the files are still marked as downloaded: unblock the ZIP and extract it again. Do not change the machine-wide setting as a quick fix.
+A new PC has no script setting; the installer launchers then allow its own scripts for their window only. If a chosen setting blocks them, ask your administrator on a work or school PC. On your own PC, `Get-ExecutionPolicy -List` shows which line sets it; run it in PowerShell 7 if that is installed, because the two editions keep separate settings. See [Scripts are blocked](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.1/windows/README.md#scripts-are-blocked). "Not digitally signed" means the files are still marked as downloaded: unblock the ZIP and extract it again. Do not change the machine-wide setting as a quick fix.
 
 ## Ubuntu service won't start
 

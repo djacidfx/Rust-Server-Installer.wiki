@@ -3,6 +3,9 @@
 
 ### START HERE
 - [🏠 Wiki Home](Home)
+- [**Release status & known issues**](Release-Status)
+- [**Online Administrator Handbook**](https://wildcatstudio.us/rust-server-installer/handbook/)
+- [Product page](https://wildcatstudio.us/rust-server-installer/)
 - [Your first server: complete walkthrough](First-Server-Walkthrough)
 - [Requirements & preparation](Requirements-and-Preparation)
 - [Hosting options & costs](Hosting-Options-and-Costs)
@@ -46,5 +49,6 @@
 ### PROJECT
 - [Repository](https://github.com/djacidfx/Rust-Server-Installer)
 - [Issues & feature requests](https://github.com/djacidfx/Rust-Server-Installer/issues)
-- [Releases](https://github.com/djacidfx/Rust-Server-Installer/releases)
+- [Download 2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1)
+- [All releases](https://github.com/djacidfx/Rust-Server-Installer/releases)
 - [Support WildCat Studio](https://wildcatstudio.us/support/)

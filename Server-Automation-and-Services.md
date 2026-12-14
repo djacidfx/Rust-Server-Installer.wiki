@@ -2,7 +2,7 @@
 
 [Home](Home) · [Backups](Backups-and-Recovery) · [Updates](Updates-and-Maintenance)
 
-**Status:** The installers provide launchers, save-checked stopping, daily backups, startup and wipe schedules. See [Windows](Windows-Installation) and [Ubuntu](Ubuntu-Installation). This chapter explains the underlying platform concepts.
+**Status:** The installers provide launchers, save-checked stopping, daily backups, startup and wipe schedules. In 2.0.0-rc.1 an Ubuntu reboot or `systemctl stop` does **not** save the world; use `sudo rustctl stop` first. See [Windows](Windows-Installation) and [Ubuntu](Ubuntu-Installation). This chapter explains the underlying platform concepts.
 
 ## Ubuntu: systemd
 

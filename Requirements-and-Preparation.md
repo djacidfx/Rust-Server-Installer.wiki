@@ -20,7 +20,7 @@
 2. Check free disk space on both the install volume and backup destination.
 3. Confirm that another Rust instance is not using your proposed ports.
 4. Determine whether your ISP uses CGNAT if you need internet players.
-5. Read the installer script and confirm which release or branch you downloaded.
+5. Confirm that you downloaded the release archive, not GitHub's "Source code" file, and check it against `SHA256SUMS`.
 6. Prefer a non-production test server for new installer versions.
 
 ## Version awareness

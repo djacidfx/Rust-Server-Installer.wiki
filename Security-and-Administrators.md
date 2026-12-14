@@ -4,7 +4,7 @@
 
 ## Granting administrator rights
 
-> **Installer users:** the Ubuntu manager offers no server console and neither installer offers RCON. To manage roles use `admin`, `admins` and `remove` in the Windows menu, or `sudo rustctl admin`, `admins` and `remove` on Ubuntu, with the server stopped.
+> **Installer users:** in 2.0.0-rc.1 the Ubuntu manager offers no server console and neither installer offers RCON. To manage roles use `admin`, `admins` and `remove` in the Windows menu, or `sudo rustctl admin`, `admins` and `remove` on Ubuntu, with the server stopped.
 
 From the server console, use your own **17-digit SteamID64**:
 

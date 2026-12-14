@@ -8,7 +8,7 @@
 
 ## With the installer
 
-Stop the server, then use `wipe` (Windows menu or `WipeServer.bat`) or `sudo rustctl wipe map|blueprints|both`. You see the exact files, type a confirmation and get a verified safety backup first. Other player databases are kept.
+Stop the server, then use `wipe` (Windows menu or `WipeServer.bat`) or `sudo rustctl wipe map|blueprints|both`. You see the exact files, type a confirmation and get a verified safety backup first. Other player databases are kept. Blueprint wipes on Ubuntu have automated tests only.
 
 On Ubuntu every wipe also leaves a full identity copy in a `.wipe-*` folder under the game folder, which retention does not remove.
 
