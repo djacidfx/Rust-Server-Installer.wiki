@@ -6,6 +6,8 @@
 
 > **Switching frameworks in 2.0.0-rc.1 does not carry plugins, settings or data,** and the prompt does not say so. Copy the `oxide` or `carbon` folder first. Carbon's own updater is also left on. Details: [known issues](Release-Status).
 
+> **Pictures and a first plugin:** the website has a [modding guide](https://wildcatstudio.us/rust-server-installer/#modding) and a [first-plugin walkthrough](https://wildcatstudio.us/rust-server-installer/handbook/#mod-start).
+
 ## Community or Modded listing?
 
 Before installing gameplay-changing plugins, read [Facepunch's server classification policy](Community-vs-Modded-Servers). Administrative-only plugins may be permitted under Community, but gathering changes, kits, and player-facing UI generally require Modded. Do not assume choosing a framework automatically settles your listing obligations.
