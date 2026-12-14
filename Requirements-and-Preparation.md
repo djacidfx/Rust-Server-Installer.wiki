@@ -12,7 +12,7 @@
 - Decide whether your server will be local-only, LAN, or public internet-facing.
 - Choose a server identity, hostname, world size/seed, player limit, and ports.
 - Have your own SteamID64 available if you want owner permissions.
-- The preview does not offer RCON and needs no password from you. Do not edit `server.cfg` to turn it on.
+- The installer does not offer RCON and needs no password from you. Do not edit `server.cfg` to turn it on.
 
 ## Preflight checklist
 
@@ -25,7 +25,7 @@
 
 ## Version awareness
 
-The Windows and Ubuntu installers on `main` are a development preview. The [release page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the older Windows-only batch installer.
+Version 2.0.0 has a separate download for Windows and for Ubuntu. Until it is listed on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases), the only download there is the older Windows-only batch installer.
 
 ## Terminology
 

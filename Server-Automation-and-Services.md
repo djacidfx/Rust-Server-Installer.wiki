@@ -2,7 +2,7 @@
 
 [Home](Home) · [Backups](Backups-and-Recovery) · [Updates](Updates-and-Maintenance)
 
-**Status:** The preview installers provide launchers, save-checked stopping, daily backups, startup and wipe schedules. See [Windows](Windows-Installation) and [Ubuntu](Ubuntu-Installation). This chapter explains the underlying platform concepts.
+**Status:** The installers provide launchers, save-checked stopping, daily backups, startup and wipe schedules. See [Windows](Windows-Installation) and [Ubuntu](Ubuntu-Installation). This chapter explains the underlying platform concepts.
 
 ## Ubuntu: systemd
 

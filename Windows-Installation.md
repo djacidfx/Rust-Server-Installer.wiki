@@ -2,7 +2,7 @@
 
 [← Preparation](Requirements-and-Preparation) · [Configuration →](Server-Configuration)
 
-> **Development preview.** Windows 11 x64 has been tested with a real Rust server, on one test computer with the server set up for that computer only. Player connections, internet hosting and standard (non-administrator) accounts have not been tested. Use a test PC and data you can afford to lose.
+> **Release candidate.** Windows 11 x64 has been tested with real Rust servers on a test computer, from that computer only. Player connections, internet hosting and standard (non-administrator) accounts have not been tested. See [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md).
 
 ## Requirements
 
@@ -10,7 +10,7 @@ Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backup
 
 ## Guided first-time installation
 
-1. Get the current source from the [repository](https://github.com/djacidfx/Rust-Server-Installer) (**Code → Download ZIP**). Before extracting, right-click the ZIP, choose **Properties**, tick **Unblock** if it is shown, and select OK.
+1. Download the Windows archive and `SHA256SUMS` from a 2.0.0 release on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) and compare the checksum with `Get-FileHash`. Before extracting, right-click the ZIP, choose **Properties**, tick **Unblock** if it is shown, and select OK.
 2. Extract into a folder only you control, and double-click the included **Setup.bat**.
 3. A new Windows PC refuses scripts until a setting is chosen. When nobody has chosen one, Setup and the launchers allow the installer's own scripts for their window only; no setting is saved. A setting chosen by you or your administrator is left in charge. See [Troubleshooting](Troubleshooting).
 4. Choose **Install**. Press Enter to use the `WildCatRustServer` folder under your private LocalAppData folder.
@@ -19,7 +19,11 @@ Windows 11 x64, a local NTFS disk with at least 20 GiB free plus room for backup
 7. Start the server. The first world can take several minutes.
 8. Open Rust, press **F1** and enter `client.connect 127.0.0.1:28015`, using your game port if you changed it. For other players see [Networking and connections](Networking-and-Connections).
 
+If setup stops part way (a lost connection, a closed window), run it again with the same folder name and type the RESUME phrase shown.
+
 ## Managing the server
+
+The manager opens with a dashboard (state, players, build, disk space, last backup, next wipe, warnings) and a grouped menu. Type `a` for every entry, `?` for help, `/word` to search, and choose `appearance` for enhanced, classic or plain screens or arrow keys.
 
 Use the `.bat` files in the installed server folder.
 
@@ -36,11 +40,15 @@ To stop, **run `StopServer.bat` first**. Then in the server console type `server
 
 If the console was closed or quit without running stop, or after a crash or a Windows restart, check the world and then choose `confirm` in the menu. Until you do, wipes, updates and rollback are blocked.
 
-Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list` and `upgrade`. The [Windows guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/windows/README.md) explains each one.
+Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list`, `cleanup` (delete older version copies), `appearance`, `about` and `upgrade`. The [Windows guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/windows/README.md) explains each one.
 
 ## Running setup again
 
 Setup recognizes a server it manages and opens management. Choose a new folder name for another server. It never imports or changes an older batch installation, and old saves cannot be imported; see [Moving from a batch installation](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/MIGRATION.md).
+
+## Upgrading and uninstalling
+
+To upgrade, stop the server, run `Setup.bat` from the newer archive, choose **Manage**, then `upgrade`. There is no uninstall command: turn off the startup, backup and wipe tasks, stop the server, export the backups you want, and delete that server's folder under LocalAppData.
 
 ## First-run acceptance
 
@@ -54,4 +62,4 @@ Do not solve a file-permission problem by granting Everyone full control of a dr
 
 ## The older batch installer
 
-The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone script, `Rust.Server.Install.Script.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by the preview. If you already use it, back up its identity folder before any change.
+The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone script, `Rust.Server.Install.Script.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by this installer. If you already use it, back up its identity folder before any change.

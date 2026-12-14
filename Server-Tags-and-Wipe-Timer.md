@@ -2,7 +2,7 @@
 
 [Home](Home) · [Wipes](Wipes-and-Scheduling) · [Branding](Server-Branding-and-Discovery)
 
-> **Installer users:** the steps below need a server console or RCON. The Ubuntu preview offers neither, and `server.cfg` must not be edited.
+> **Installer users:** the steps below need a server console or RCON. The Ubuntu manager offers neither, and `server.cfg` must not be edited.
 
 ## Server browser tags
 

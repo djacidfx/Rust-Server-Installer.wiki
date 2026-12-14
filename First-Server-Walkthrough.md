@@ -2,7 +2,7 @@
 
 [Home](Home) · [Windows](Windows-Installation) · [Ubuntu](Ubuntu-Installation) · [Modded setup](Modded-Server-Setup)
 
-**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. It uses the Windows and Ubuntu installers on `main`, a development preview.
+**Goal:** Go from an empty machine to a running Rust server that you can join, administer, and back up. This chapter works for people who have never hosted a game server before. It uses the Windows and Ubuntu installers, version 2.0.0; see [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md).
 
 ## 0. Decide where the server will run
 
@@ -46,7 +46,7 @@ Stop the server, then use the installer's **backup** and **verify**. Use **expor
 
 ## 6. Make it public — optional
 
-Give the host a stable LAN IP or DHCP reservation. Forward the **game and query UDP ports** to that host; keep RCON TCP closed. The preview installers do not use it. Test from outside the LAN. If the ISP uses CGNAT, ordinary router forwarding may not work. See [networking](Networking-and-Connections).
+Give the host a stable LAN IP or DHCP reservation. Forward the **game and query UDP ports** to that host; keep RCON TCP closed. The installers do not use it. Test from outside the LAN. If the ISP uses CGNAT, ordinary router forwarding may not work. See [networking](Networking-and-Connections).
 
 ## 7. Add plugins only after baseline works
 

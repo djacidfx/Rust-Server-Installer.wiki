@@ -1,6 +1,6 @@
 # WildCat Studio Rust Server Installer — Administrator Wiki
 
-> **Active development — not yet release-ready.** These pages describe the Windows and Ubuntu installers on the repository's `main` branch, which are a development preview for isolated testing. The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the older standalone batch installer; it behaves differently and is covered at the end of [Windows installation](Windows-Installation).
+> **Version 2.0.0-rc.1 is a release candidate.** Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md) and keep verified backups. Until a 2.0.0 release is listed on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases), the only download there is the older 2023 batch installer, which behaves differently; see the end of [Windows installation](Windows-Installation).
 
 Welcome! This is the operations manual for installing, configuring, securing, updating, backing up, and eventually automating a Rust dedicated server without having to become a part-time archaeologist of forum posts.
 
@@ -36,9 +36,9 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 - [Logs and incident response](Logs-and-Incident-Response) — diagnosing failures and preserving evidence.
 - [Glossary and FAQ](Glossary-and-FAQ) — beginner terminology and common questions.
 
-## What the preview does
+## What the installer does
 
-Both installers set up a vanilla server through SteamCMD, then give you a menu to start, stop, update, back up, restore, wipe and schedule maintenance, and to run several separate servers. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing on a real server. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Full real-server qualification is still outstanding, including player connections and internet hosting.
+Windows and Ubuntu each have their own download. Setup installs a vanilla server through SteamCMD, can finish an interrupted installation, and gives you a manager with a dashboard and grouped menu to start, stop, update, back up, restore, wipe and schedule maintenance, clean up old version copies, upgrade the manager itself and run several separate servers. Screens can be enhanced, classic or plain. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing. Ubuntu installs vanilla procedural maps only. Remote console (RCON) access is not provided. Player connections and internet hosting have not been tested.
 
 ## Common questions
 
@@ -46,7 +46,7 @@ Both installers set up a vanilla server through SteamCMD, then give you a menu t
 
 **Does the installer configure my router?** No. Router access is outside the machine and must not be silently modified.
 
-**Can I wipe automatically?** Yes, as an opt-in schedule in the preview. It is off until you set it up. Read [Wipes and scheduling](Wipes-and-Scheduling) first.
+**Can I wipe automatically?** Yes, as an opt-in schedule. It is off until you set it up. Read [Wipes and scheduling](Wipes-and-Scheduling) first.
 
 **Is this an official Rust product?** No. This is an independent community utility, not endorsed by Facepunch Studios or Valve.
 

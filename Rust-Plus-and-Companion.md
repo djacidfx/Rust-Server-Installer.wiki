@@ -4,7 +4,7 @@
 
 Rust+ connects players' companion apps to a Rust server for supported notifications and interactions. It uses a **separate companion service**, not the game UDP port or the RCON port. Follow [Facepunch's Rust+ server guide](https://wiki.facepunch.com/rust/rust-companion-server) for current configuration and diagnostics.
 
-> **Installer users:** both preview installers disable Rust+.
+> **Installer users:** both installers disable Rust+.
 
 ## Before enabling
 

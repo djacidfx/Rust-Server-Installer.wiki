@@ -1,12 +1,12 @@
-# Ubuntu installation — development track
+# Ubuntu installation
 
 [← Preparation](Requirements-and-Preparation) · [Configuration →](Server-Configuration)
 
-> **Development preview** for vanilla servers. Use an isolated Ubuntu 24.04 LTS x86-64 machine with systemd, sudo and Python 3, with at least 20 GiB free under `/opt`.
+> **Release candidate** for vanilla servers. Use Ubuntu 24.04 LTS x86-64 with systemd, sudo and Python 3, and at least 20 GiB free under `/opt`. See [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md).
 
 ## Install
 
-1. Get the current source from the [repository](https://github.com/djacidfx/Rust-Server-Installer) and extract it. Open a terminal in that folder.
+1. Download the Ubuntu archive and `SHA256SUMS` from a 2.0.0 release on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases), check it with `sha256sum`, and extract it. Open a terminal in that folder.
 2. Run:
 
 ```bash
@@ -15,14 +15,20 @@ sudo bash ubuntu-install.sh
 
 3. Press Enter for **Install**, then Enter for **Quick Start**, and name the server. Leave the owner blank unless you have your own Steam64 ID.
 4. Quick Start keeps the game on this computer. Choose **Advanced** and `0.0.0.0` for network play only on a protected network.
-5. Read the preview and type `INSTALL`. Read the Steam license and decide whether to agree. The download can take several minutes.
+5. Read the review and type `INSTALL`. Read the Steam license and decide whether to agree. The download can take several minutes.
 6. Start the server, then on the same PC press **F1** in Rust and enter `client.connect 127.0.0.1:28015`.
+
+If setup stops during the download, run the same command again and type `FINISH`.
 
 The server runs as the unprivileged `rustserver` account under `/opt/rustserver`.
 
 ## Manage
 
-Run `sudo rustctl` for the menu, or use a command: `status`, `logs`, `start`, `stop`, `restart`, `backup`, `snapshots`, `verify`, `restore`, `check`, `update`, `rollback`, `wipe`, `wipes`, `schedule`, `startup`, `retention`, `export`, `import` and `instances`. Stop waits for a new automatic save before shutting down, and leaves Rust running if none appears. A plain `systemctl stop` has no save check.
+Run `sudo rustctl` for the menu, or use a command: `status`, `logs`, `start`, `stop`, `restart`, `backup`, `snapshots`, `verify`, `restore`, `check`, `update`, `rollback`, `wipe`, `wipes`, `schedule`, `startup`, `retention`, `export`, `import`, `instances`, `cleanup`, `appearance` and `about`. The menu shows a dashboard first; `a` shows every entry, `?` gives help and `/word` searches. Stop waits for a new automatic save before shutting down, and leaves Rust running if none appears. A plain `systemctl stop` has no save check.
+
+## Upgrading and uninstalling
+
+To upgrade, stop every server, then run `sudo bash ubuntu-install.sh --upgrade` from the newer archive and type `UPGRADE`. There is no uninstall command; the [Ubuntu guide](https://github.com/djacidfx/Rust-Server-Installer/blob/main/ubuntu/README.md) lists the manual steps.
 
 ## Several servers
 

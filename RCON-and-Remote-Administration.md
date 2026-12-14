@@ -2,7 +2,7 @@
 
 [Home](Home) · [Security](Security-and-Administrators) · [Console reference](Server-Console-Reference)
 
-> **Installer users:** the Windows and Ubuntu previews offer no RCON. Do not edit `server.cfg` to turn it on. The guidance below is for servers you manage yourself.
+> **Installer users:** the Windows and Ubuntu installers offer no RCON. Do not edit `server.cfg` to turn it on. The guidance below is for servers you manage yourself.
 
 **RCON is remote administrative access. Treat it like a privileged account, not a public game port.**
 

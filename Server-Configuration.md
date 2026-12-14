@@ -16,7 +16,7 @@
 | Query port | Server discovery | Confirm current Rust behavior and firewall rules |
 | RCON | Remote administration | Use a strong secret and restricted access |
 
-> **Installer users: do not edit `server.cfg`.** It holds only the line setup generated. With an added setting, Windows refuses every management action, and Ubuntu refuses to start, update or back up until you remove it. Change settings with `edit` (Windows) or `sudo rustctl edit` (Ubuntu). The preview installers keep the identity, world size and seed fixed after setup (Windows can switch to a custom map) and do not offer RCON.
+> **Installer users: do not edit `server.cfg`.** It holds only the line setup generated. With an added setting, Windows refuses every management action, and Ubuntu refuses to start, update or back up until you remove it. Change settings with `edit` (Windows) or `sudo rustctl edit` (Ubuntu). The installers keep the identity, world size and seed fixed after setup (Windows can switch to a custom map) and do not offer RCON.
 
 ## Safe change procedure
 
@@ -34,7 +34,7 @@ Procedural maps use a seed and world size. Custom maps may require a compatible 
 
 ## Multiple servers
 
-Assign each instance a distinct identity, installation directory or carefully isolated state, ports, logs, backup policy, and wipe policy. Both preview installers can run several separate servers and refuse a save folder name or port that another one holds.
+Assign each instance a distinct identity, installation directory or carefully isolated state, ports, logs, backup policy, and wipe policy. Both installers can run several separate servers and refuse a save folder name or port that another one holds.
 
 ## Configuration safety
 
