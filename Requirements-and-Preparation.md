@@ -25,7 +25,7 @@
 
 ## Version awareness
 
-Version 2.0.0 has a separate download for Windows and for Ubuntu. Until it is listed on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases), the only download there is the older Windows-only batch installer.
+Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1). GitHub still labels the older 2023 batch installer "Latest"; it is a different program.
 
 ## Terminology
 

@@ -1,6 +1,6 @@
 # WildCat Studio Rust Server Installer — Administrator Wiki
 
-> **Version 2.0.0-rc.1 is a release candidate.** Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md) and keep verified backups. Until a 2.0.0 release is listed on the [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases), the only download there is the older 2023 batch installer, which behaves differently; see the end of [Windows installation](Windows-Installation).
+> **Version 2.0.0-rc.1 is a release candidate.** Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md) and keep verified backups. Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1). GitHub still labels the older 2023 batch installer "Latest"; it is a different program that behaves differently; see the end of [Windows installation](Windows-Installation).
 
 Welcome! This is the operations manual for installing, configuring, securing, updating, backing up, and eventually automating a Rust dedicated server without having to become a part-time archaeologist of forum posts.
 
