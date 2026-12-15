@@ -62,3 +62,13 @@ Check [Troubleshooting](Troubleshooting), then [open an issue](https://github.co
 
 **WildCat Studio** · [Project README](https://github.com/djacidfx/Rust-Server-Installer#readme) · [Issues](https://github.com/djacidfx/Rust-Server-Installer/issues) · [Support](https://wildcatstudio.us/support/)
 *Your server. Your rules. Your responsibility to keep a backup.*
+
+## Acknowledgments and Support
+
+WildCat Studio develops and maintains this project. If you find it useful or build upon our work, I would appreciate acknowledgment of WildCat Studio as the original project creator.
+
+If you would like to support continued development, voluntary donations are always appreciated but never required.
+
+Support: <https://wildcatstudio.us/support/>
+
+These requests are voluntary and do not impose additional conditions on the applicable software licenses. All existing copyright notices and third-party licensing obligations remain applicable.
