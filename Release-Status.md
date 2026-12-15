@@ -2,7 +2,7 @@
 
 [Home](Home) · [Windows](Windows-Installation) · [Ubuntu](Ubuntu-Installation) · [Troubleshooting](Troubleshooting)
 
-## Recommended: 2.0.0-rc.2
+## 2.0.0-rc.2: Recommended prerelease
 
 **2.0.0-rc.2 is the recommended download.** It is a pre-release, not a production-certified stable release. It passes the automated tests on Windows and Ubuntu and fixes known data-loss and security defects in 2.0.0-rc.1, but **it has not been run against a real Rust server yet. Full real-system qualification is outstanding.** Try it on a disposable server first and keep verified backups.
 
@@ -12,14 +12,15 @@
 - [What has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md)
 - [Release notes](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.2/RELEASE_NOTES.md)
 
-## Development previews
+## 2.0.1-beta.1: Development preview
 
-For testing and feedback only, on disposable servers:
+[2.0.1-beta.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.1-beta.1) is for testing and feedback, on disposable servers only. It has not been run against a real Rust server.
 
-- [2.0.1-beta.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.1-beta.1): maintenance and feature preview
-- [2.1.0-alpha.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.1.0-alpha.1): experimental remote administration
+## 2.1.0-alpha.1: Experimental remote administration preview
 
-## Earlier: 2.0.0-rc.1
+[2.1.0-alpha.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.1.0-alpha.1) is for testing and feedback, on disposable servers only. It has not been run against a real Rust server, and its remote features have not been tried against a real host or panel.
+
+## 2.0.0-rc.1: Superseded, with known defects
 
 [2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1) stays available. It was tested with real servers on one Windows 11 and one Ubuntu 24.04 virtual machine, but it has defects that rc.2 fixes. If you still run it:
 
