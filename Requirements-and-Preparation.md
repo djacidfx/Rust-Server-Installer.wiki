@@ -25,7 +25,7 @@
 
 ## Version awareness
 
-Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1).
+Download the Windows or Ubuntu archive from the [recommended 2.0.0-rc.2 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.2).
 
 ## Terminology
 

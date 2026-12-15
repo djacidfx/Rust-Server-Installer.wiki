@@ -2,7 +2,7 @@
 
 [Home](Home) · [Networking](Networking-and-Connections) · [Community vs Modded](Community-vs-Modded-Servers)
 
-> **Installer users (2.0.0-rc.1):** `edit` changes the name and description. Website and header image are not settings the installers offer.
+> **Installer users:** in 2.0.0-rc.2 the settings editor changes the name, description, website and header image. In 2.0.0-rc.1 `edit` changes the name and description only.
 
 ## Player-facing basics
 

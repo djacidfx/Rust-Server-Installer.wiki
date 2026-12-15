@@ -49,7 +49,7 @@
 ### PROJECT
 - [Repository](https://github.com/djacidfx/Rust-Server-Installer)
 - [Issues & feature requests](https://github.com/djacidfx/Rust-Server-Installer/issues)
-- [Download 2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1)
+- [Download 2.0.0-rc.2 (recommended)](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.2)
 - [All releases](https://github.com/djacidfx/Rust-Server-Installer/releases)
 - [Support WildCat Studio](https://wildcatstudio.us/support/)
 

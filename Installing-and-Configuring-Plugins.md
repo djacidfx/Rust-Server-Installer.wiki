@@ -2,7 +2,7 @@
 
 [← Sources](Plugin-Marketplaces) · [Permissions →](Plugin-Permissions-and-Commands)
 
-> **Installer users (2.0.0-rc.1):** the manager does not manage plugins. Backups do not include them, and switching frameworks leaves them behind. See [known issues](Release-Status). On Ubuntu, adding a framework by hand to a managed server stops the manager updating it.
+> **Installer users:** 2.0.0-rc.2 lists, disables and enables plugins, carries them across framework changes and includes them in backups (not yet qualified on a real system). 2.0.0-rc.1 does none of this. See [release status](Release-Status).
 
 > **Pictures and a first plugin:** the website has a [modding guide](https://wildcatstudio.us/rust-server-installer/#modding) and a [first-plugin walkthrough](https://wildcatstudio.us/rust-server-installer/handbook/#mod-start).
 

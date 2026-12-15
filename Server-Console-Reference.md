@@ -2,7 +2,7 @@
 
 [Home](Home) · [RCON](RCON-and-Remote-Administration) · [Security](Security-and-Administrators)
 
-> **Installer users:** in 2.0.0-rc.1 the Ubuntu manager offers no server console and neither installer offers RCON. To manage roles use `admin`, `admins` and `remove` in the Windows menu, or `sudo rustctl admin`, `admins` and `remove` on Ubuntu, with the server stopped.
+> **Installer users:** neither installer offers RCON. In 2.0.0-rc.2, Ubuntu has a local server console and Windows has `console COMMAND`, which types into the server window and may not be able to confirm the reply. 2.0.0-rc.1 has no Ubuntu console. To manage roles, stop the server, then use `admin`, `admins` and `remove` in the Windows menu, or `sudo rustctl admin`, `admins` and `remove` on Ubuntu.
 
 **Where commands go:** A trusted interactive Rust server console or authenticated RCON session. Do **not** type these into Windows Command Prompt, Bash, or the in-game client F1 console unless a particular command is explicitly supported there.
 

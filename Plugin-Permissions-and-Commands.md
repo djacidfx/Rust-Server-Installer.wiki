@@ -2,7 +2,7 @@
 
 [← Plugin installation](Installing-and-Configuring-Plugins) · [Security →](Security-and-Administrators)
 
-> **Installer users (2.0.0-rc.1):** the manager has no server console. Grant owner and moderator with `admin` (Windows) or `sudo rustctl admin` (Ubuntu) while the server is stopped.
+> **Installer users:** grant owner and moderator with `admin` (Windows) or `sudo rustctl admin` (Ubuntu) while the server is stopped. In 2.0.0-rc.2, Ubuntu has a local server console and Windows has `console COMMAND`, which types into the server window and may not be able to confirm the reply. 2.0.0-rc.1 has no Ubuntu console.
 
 ## Two different permission systems
 

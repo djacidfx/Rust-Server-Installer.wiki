@@ -12,8 +12,8 @@ The [online Administrator Handbook](https://wildcatstudio.us/rust-server-install
 
 ## Guided first-time installation
 
-1. Download the Windows archive and `SHA256SUMS` from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1) and compare the checksum with `Get-FileHash`. Before extracting, right-click the ZIP, choose **Properties**, tick **Unblock** if it is shown, and select OK.
-2. Extract into a folder only you control, and double-click the included **Setup.bat**.
+1. Download the Windows archive and `SHA256SUMS` from the [recommended 2.0.0-rc.2 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.2) and compare the checksum with `Get-FileHash`. Before extracting, right-click the ZIP, choose **Properties**, tick **Unblock** if it is shown, and select OK.
+2. Extract into a folder only you control, and double-click the included **Start-Installer.bat**.
 3. A new Windows PC refuses scripts until a setting is chosen. When nobody has chosen one, Setup and the launchers allow the installer's own scripts for their window only; no setting is saved. A setting chosen by you or your administrator is left in charge. See [Troubleshooting](Troubleshooting).
 4. Choose **Install**. Press Enter to use the `WildCatRustServer` folder under your private LocalAppData folder.
 5. Press Enter for **Quick Start**, then name the server. Leave the owner blank unless you have your own Steam64 ID. For LAN play choose **Advanced** and select network play only on a protected network.
@@ -42,7 +42,7 @@ To stop, **run `StopServer.bat` first**. Then in the server console type `server
 
 If the console was closed or quit without running stop, or after a crash or a Windows restart, check the world and then choose `confirm` in the menu. Until you do, wipes, updates and rollback are blocked.
 
-Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list`, `cleanup` (delete older version copies), `appearance`, `about` and `upgrade`. The [Windows 2.0.0-rc.1 guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.1/windows/README.md) explains each one.
+Menu choices also include `admin`, `admins`, `remove`, `schedule`, `startup`, `wipes`, `export`, `import`, `framework`, `map`, `diagnose`, `list`, `cleanup` (delete older version copies), `appearance`, `about` and `upgrade`. The [Windows guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.2/windows/README.md) explains each one.
 
 > **Before you use `framework`:** copy `game\oxide` or `game\carbon` somewhere safe. Switching or removing a framework does not carry plugins, settings or data, and the prompt does not say so. See [known issues](Release-Status).
 
@@ -52,7 +52,7 @@ Setup recognizes a server it manages and opens management. Choose a new folder n
 
 ## Upgrading and uninstalling
 
-To upgrade, stop the server, run `Setup.bat` from the newer archive, choose **Manage**, then `upgrade`. There is no uninstall command: turn off the startup, backup and wipe tasks, stop the server, export the backups you want, and delete that server's folder under LocalAppData.
+To upgrade, stop the server, run `Start-Installer.bat` from the newer archive, choose **Manage**, then `upgrade`. To remove a server, export the backups you want, run `Start-Installer.bat` from the installer folder, choose **Manage** and use `uninstall`.
 
 ## First-run acceptance
 

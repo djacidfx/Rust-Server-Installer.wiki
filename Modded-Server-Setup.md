@@ -2,9 +2,9 @@
 
 [← Home](Home) · [Plugin sources →](Plugin-Marketplaces) · [Plugin installation →](Installing-and-Configuring-Plugins)
 
-> **Status:** The Windows manager can switch a server between vanilla, Oxide/uMod and Carbon. Both have been installed on a real Windows server and loaded a small test plugin. Third-party plugins have not been tested, so treat your first attempt as a test. Linux Rust servers, Ubuntu included, run Oxide/uMod and Carbon, but 2.0.0-rc.1 does not automate them on Ubuntu. Do not assume every plugin or framework is compatible.
+> **Status:** The Windows manager can switch a server between vanilla, Oxide/uMod and Carbon. Both have been installed on a real Windows server and loaded a small test plugin. Third-party plugins have not been tested, so treat your first attempt as a test. Those runs were with 2.0.0-rc.1. 2.0.0-rc.2 manages both frameworks on Windows and Ubuntu, and has not been qualified on a real system yet. Do not assume every plugin or framework is compatible.
 
-> **Switching frameworks in 2.0.0-rc.1 does not carry plugins, settings or data,** and the prompt does not say so. Copy the `oxide` or `carbon` folder first. Carbon's own updater is also left on. Details: [known issues](Release-Status).
+> **Still on 2.0.0-rc.1?** Switching frameworks there does not carry plugins, settings or data, and Carbon's own updater is left on. Upgrade, or read the [known issues](Release-Status) first.
 
 > **Pictures and a first plugin:** the website has a [modding guide](https://wildcatstudio.us/rust-server-installer/#modding) and a [first-plugin walkthrough](https://wildcatstudio.us/rust-server-installer/handbook/#mod-start).
 
@@ -41,7 +41,7 @@ Before installing gameplay-changing plugins, read [Facepunch's server classifica
 
 ## 4. Ubuntu
 
-In 2.0.0-rc.1 the Ubuntu installer does not add frameworks ([automation is built but not released](Release-Status)). To run one on Linux now, install the server yourself following the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and the framework publisher's current Linux instructions. Use a dedicated unprivileged account and check the logs to confirm startup.
+On Ubuntu, 2.0.0-rc.2 adds a framework with `framework`; see the [Ubuntu guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.2/ubuntu/README.md). With 2.0.0-rc.1, or on a server you manage yourself, follow the [official SteamCMD instructions](https://developer.valvesoftware.com/wiki/SteamCMD) and the framework publisher's current Linux instructions. Use a dedicated unprivileged account and check the logs to confirm startup.
 
 ## 5. Convert an existing vanilla server
 

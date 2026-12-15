@@ -4,7 +4,7 @@
 
 Custom maps can make a server distinctive. They can also make every new player stare at a download error. Plan accordingly.
 
-> **Installer users:** in 2.0.0-rc.1 the Windows manager sets a custom map link with `map` (limited testing); the Ubuntu manager does not. Linux Rust servers themselves can load custom maps. Do not edit installer launchers by hand.
+> **Installer users:** in 2.0.0-rc.2 both managers set a custom map link with `map` (not yet qualified on a real system); in 2.0.0-rc.1 only the Windows manager does. Do not edit installer launchers by hand.
 
 ## Where maps come from
 

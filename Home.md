@@ -1,6 +1,6 @@
 # WildCat Studio Rust Server Installer — Administrator Wiki
 
-> **Version 2.0.0-rc.1 is a release candidate.** Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md) and keep verified backups. Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1).
+> **Recommended download: [2.0.0-rc.2](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.2).** It is a pre-release, not a production-certified stable release, and full real-system qualification is still outstanding. Read [what has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md), try it on a disposable server first and keep verified backups.
 
 **[Online Administrator Handbook](https://wildcatstudio.us/rust-server-installer/handbook/)** (pictures, searchable) · **[Product page](https://wildcatstudio.us/rust-server-installer/)** · **[Release status and known issues](Release-Status)**
 
@@ -40,7 +40,7 @@ Welcome! This is the operations manual for installing, configuring, securing, up
 
 ## What the installer does
 
-Windows and Ubuntu each have their own download. Setup installs a vanilla server through SteamCMD, can finish an interrupted installation, and gives you a manager with a dashboard and grouped menu to start, stop, update, back up, restore, wipe and schedule maintenance, clean up old version copies, upgrade the manager itself and run several separate servers. Screens can be enhanced, classic or plain. Windows can also switch to Oxide/uMod, Carbon or a custom map; this has had only limited testing. In 2.0.0-rc.1 the Ubuntu setup installs vanilla procedural servers. Linux Rust servers do run Oxide/uMod and Carbon; this version just does not automate them on Ubuntu. See [release status](Release-Status). Remote console (RCON) access is not provided. Player connections and internet hosting have not been tested.
+Windows and Ubuntu each have their own download. Setup installs a vanilla server through SteamCMD, can finish an interrupted installation, and gives you a manager with a dashboard and grouped menu to start, stop, update, back up, restore, wipe and schedule maintenance, clean up old version copies, upgrade the manager itself and run several separate servers. Screens can be enhanced, classic or plain. Both managers can also switch to Oxide/uMod, Carbon or a custom map. In 2.0.0-rc.2 none of this has been qualified on a real system yet; the Windows side had limited real-server testing in 2.0.0-rc.1. See [release status](Release-Status). Remote console (RCON) access is not provided. Player connections and internet hosting have not been tested.
 
 ## Common questions
 

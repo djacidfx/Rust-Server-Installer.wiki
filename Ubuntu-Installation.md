@@ -8,7 +8,7 @@ The [online Administrator Handbook](https://wildcatstudio.us/rust-server-install
 
 ## Install
 
-1. Download the Ubuntu archive and `SHA256SUMS` from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1), check it with `sha256sum`, and extract it. Open a terminal in that folder.
+1. Download the Ubuntu archive and `SHA256SUMS` from the [recommended 2.0.0-rc.2 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.2), check it with `sha256sum`, and extract it. Open a terminal in that folder.
 2. Run:
 
 ```bash
@@ -28,11 +28,11 @@ The server runs as the unprivileged `rustserver` account under `/opt/rustserver`
 
 Run `sudo rustctl` for the menu, or use a command: `status`, `logs`, `start`, `stop`, `restart`, `backup`, `snapshots`, `verify`, `restore`, `check`, `update`, `rollback`, `wipe`, `wipes`, `schedule`, `startup`, `retention`, `export`, `import`, `instances`, `cleanup`, `appearance` and `about`. The menu shows a dashboard first; `a` shows every entry, `?` gives help and `/word` searches. Stop waits for a new automatic save before shutting down, and leaves Rust running if none appears. 
 
-> **A reboot does not save.** In 2.0.0-rc.1 a reboot, shutdown or `systemctl stop` ends the game without saving, losing up to about a minute of play. Run `sudo rustctl stop` first.
+> **Saving on reboot.** 2.0.0-rc.2 asks a running game to save before a reboot, shutdown or `systemctl stop`; this is not yet qualified on a real system, so `sudo rustctl stop` first is still the safer habit. In 2.0.0-rc.1 a reboot does not save at all.
 
 ## Upgrading and uninstalling
 
-To upgrade, stop every server, then run `sudo bash ubuntu-install.sh --upgrade` from the newer archive and type `UPGRADE`. There is no uninstall command; the [Ubuntu 2.0.0-rc.1 guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.1/ubuntu/README.md) lists the manual steps.
+To upgrade, stop every server, then run `sudo bash ubuntu-install.sh --upgrade` from the newer archive and type `UPGRADE`. To remove a server use `uninstall`; the [Ubuntu guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.2/ubuntu/README.md) explains what it keeps.
 
 ## Several servers
 
@@ -40,7 +40,7 @@ After the first install, add another with `sudo bash ubuntu-install.sh --instanc
 
 ## Modded servers on Ubuntu
 
-Rust servers on Linux, Ubuntu included, run Oxide/uMod and Carbon. 2.0.0-rc.1 of this installer does not install or manage them on Ubuntu; that automation is [built but not released](Release-Status). For now, follow the framework publisher's current Linux instructions on a server you manage yourself, and verify that the framework loads before adding plugins. Adding one by hand to a server this installer manages stops it updating or rolling that server back. See [modded setup](Modded-Server-Setup).
+Rust servers on Linux, Ubuntu included, run Oxide/uMod and Carbon, and 2.0.0-rc.2 installs and manages both. This has not been qualified on a real system yet, so try it on a disposable server. 2.0.0-rc.1 does not manage them on Ubuntu. See [modded setup](Modded-Server-Setup).
 
 ## Headless servers
 
@@ -52,4 +52,4 @@ Do not assume opening a host firewall port also configures an upstream router or
 
 ## Verification after installation
 
-Check the installed build, log output, that a world save is created, stop and start behavior, a backup you have verified and restored, and a real client connection. The [Ubuntu 2.0.0-rc.1 guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.1/ubuntu/README.md) covers recovery.
+Check the installed build, log output, that a world save is created, stop and start behavior, a backup you have verified and restored, and a real client connection. The [Ubuntu guide](https://github.com/djacidfx/Rust-Server-Installer/blob/v2.0.0-rc.2/ubuntu/README.md) covers recovery.
