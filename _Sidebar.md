@@ -52,3 +52,15 @@
 - [Download 2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1)
 - [All releases](https://github.com/djacidfx/Rust-Server-Installer/releases)
 - [Support WildCat Studio](https://wildcatstudio.us/support/)
+
+<!-- ACADEMY:BEGIN -->
+### PLUGIN DEVELOPMENT ACADEMY
+- [Academy home](Academy)
+- [Course index](Academy-Course-Index)
+- [Learning paths](Academy-Learning-Paths)
+- [Projects](Academy-Projects)
+- [Templates](Academy-Templates)
+- [Reference](Academy-Reference)
+- [Glossary](Academy-Glossary)
+- [About and licensing](Academy-About)
+<!-- ACADEMY:END -->
