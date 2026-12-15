@@ -64,6 +64,6 @@ Confirm that the server stays running, a world save is created and a Rust client
 
 Do not solve a file-permission problem by granting Everyone full control of a drive or folder.
 
-## The older batch installer
+## An older batch installation
 
-The [releases page](https://github.com/djacidfx/Rust-Server-Installer/releases) still offers the original standalone script, `Rust.Server.Install.Script.bat`. It suggests `C:\SteamCMD` and `C:\RustServer` and generates its own `StartServer.bat`, `UpdateServer.bat` and `WipeServer.bat`. It has no verified backups or save checks, and it puts the RCON password on the server's command line. Do not run it over a server managed by this installer. If you already use it, back up its identity folder before any change.
+This installer never imports or changes an installation made by an older batch script. Back up that installation's identity folder before any change, and never run both on the same ports. See [Server migration](Server-Migration).

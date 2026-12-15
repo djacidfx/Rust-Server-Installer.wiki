@@ -25,7 +25,7 @@
 
 ## Version awareness
 
-Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1). GitHub may still label the older 2023 batch installer "Latest"; it is retired, legacy and unsupported, and a different program.
+Download the Windows or Ubuntu archive from the [2.0.0-rc.1 pre-release](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1).
 
 ## Terminology
 

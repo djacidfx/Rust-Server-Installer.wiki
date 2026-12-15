@@ -4,7 +4,7 @@
 
 **Current version: 2.0.0-rc.1, a release candidate.** It has been tested with real servers on one Windows 11 and one Ubuntu 24.04 virtual machine. No player has joined yet, and internet hosting is untested.
 
-- [Download 2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1) (GitHub may still label the 2023 batch installer "Latest"; it is retired, legacy and unsupported, and a different program)
+- [Download 2.0.0-rc.1](https://github.com/djacidfx/Rust-Server-Installer/releases/tag/v2.0.0-rc.1)
 - [Product page](https://wildcatstudio.us/rust-server-installer/)
 - [Online Administrator Handbook](https://wildcatstudio.us/rust-server-installer/handbook/)
 - [What has and has not been tested](https://github.com/djacidfx/Rust-Server-Installer/blob/main/docs/PLATFORMS.md)
